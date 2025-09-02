@@ -1,7 +1,9 @@
+import DesktopHome from "@/components/layout/desktop/home/DesktopHome";
+
 export default function Home() {
   return (
-    <>
-      <h1>Home Page</h1>
-    </>
+   <div className="">
+    <DesktopHome/>
+   </div>
   );
 }
