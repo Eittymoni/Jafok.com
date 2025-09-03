@@ -1,6 +1,14 @@
 import type { Metadata } from "next";
-import {Poppins, Inter, Manrope, Montserrat } from "next/font/google";
+import {Poppins, Inter, Manrope, Montserrat,Belanosima } from "next/font/google";
 import "./globals.css";
+
+// Optional fonts for selective use
+
+const belanosima = Belanosima({
+  weight: ["400", "600", "700"],
+  subsets: ["latin"],
+  variable: "--font-belanosima",
+});
 
 const poppins = Poppins({
   weight: ["300", "400", "500", "600", "700"],
@@ -8,7 +16,7 @@ const poppins = Poppins({
   variable: "--font-poppins",
 });
 
-// Optional fonts for selective use
+
 const inter = Inter({
   weight: ["400", "500", "600", "700"],
   subsets: ["latin"],
