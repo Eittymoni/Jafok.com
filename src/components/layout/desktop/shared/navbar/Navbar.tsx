@@ -5,6 +5,7 @@ import Link from 'next/link';
 import React, { useState } from 'react';
 import { HiMenuAlt3 } from 'react-icons/hi';
 import MenuSidebar from './menuSidebar/MenuSidebar';
+import Button from '@/components/ui/button/Button';
 
 const Navbar :React.FC = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -47,43 +48,67 @@ const Navbar :React.FC = () => {
 
             {/* Action Buttons */}
             <div className="flex items-center gap-4">
-              <button className="border border-black text-primary px-4 py-1 rounded-full text-xs font-semibold ">
-                Find My Trip
-              </button>
+              <Button
+        bgColor="bg-white"                  
+        textColor="text-primary"           
+        rounded="rounded-full"              
+        border="border border-black"        
+        className="px-4 py-1 text-xs font-semibold"
+      >
+        Find My Trip
+      </Button>
 
-              <button className="border border-black px-2 py-1 rounded-full ">
-                <Image
-                  src={"/usFlag.svg"}
-                  alt="US Flag"
-                  width={30}
-                  height={15}
-                  className=" "
-                />
-              </button>
-
-              <button className="border border-black px-4 py-1 rounded-full text-xs font-semibold text-secondary ">
-                Help
-              </button>
+              <Button
+        bgColor="bg-white"                  
+        rounded="rounded-full"              
+        border="border border-black"        
+        className="px-4 py-1"
+        icon={
+          <Image
+            src="/usFlag.svg"
+            alt="US Flag"
+            width={30}
+            height={15}
+          />
+        }
+      />
+<Button 
+        bgColor="bg-white"                  
+        textColor="text-secondary"           
+        rounded="rounded-full"
+        border="border border-black"
+        className="px-4 py-1 text-xs font-semibold">
+          Help
+</Button>
+          
 
               {/* VIP Button */}
-              <button className="border border-black px-3 py-1 rounded-full flex items-center gap-2 ">
-                <div className="bg-black text-white px-2 py-1 rounded-full text-xs font-bold">
-                  VIP
-                </div>
-                <div className="text-xs leading-tight text-left">
-                  <div className="text-[#3ABFF0]">Sign In</div>
-                  <div className="text-secondary font-semibold">Join VIP</div>
-                </div>
-              </button>
+             <Button
+        rounded="rounded-full"
+        border="border border-black"
+        className="px-3 py-1 flex items-center gap-2"
+      >
+        {/* Left label */}
+        <div className="bg-black text-white px-2 py-1 rounded-full text-xs font-bold">
+          VIP
+        </div>
+
+        {/* Right texts */}
+        <div className="text-xs leading-tight text-left">
+          <div className="text-[#3ABFF0]">Sign In</div>
+          <div className="text-secondary font-semibold">Join VIP</div>
+        </div>
+      </Button>
             </div>
 
             {/* MenuSidebar  */}
-            <button
-              className="p-2 rounded-md hover:bg-gray-100"
-               onClick={() => setIsMenuOpen(true)}
-              >
-              <HiMenuAlt3 className="h-6 w-6 text-gray-700" />
-            </button>
+            <Button
+            className='p-2 rounded-md hover:bg-gray-100'>
+              <HiMenuAlt3 className="h-6 w-6 text-gray-700" 
+                onClick={() => setIsMenuOpen(true)}
+              />
+            </Button>
+            
           </div>
         </div>
          {/* Sidebar */}

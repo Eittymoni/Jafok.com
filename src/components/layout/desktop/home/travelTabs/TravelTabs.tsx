@@ -1,15 +1,14 @@
 "use client";
 import React, { useState } from 'react';
 import { AiFillInsurance } from 'react-icons/ai';
-import { BiGlobe } from 'react-icons/bi';
-import { FaPlane } from 'react-icons/fa';
+import { FaPassport, FaPlane } from 'react-icons/fa';
 import { MdOutlineNordicWalking } from 'react-icons/md';
 import { RiHotelBedFill } from 'react-icons/ri';
 
 const tabs = [
     { label: "Flight", icon: <FaPlane className="h-5 w-5 text-primary" /> },
     { label: "Hotel", icon: <RiHotelBedFill className="h-5 w-5 text-primary" /> },
-    { label: "Visa", icon: <BiGlobe className="h-5 w-5 text-primary" /> },
+    { label: "Visa", icon: <FaPassport className="h-5 w-5 text-primary" /> },
     { label: "Insurance", icon: <AiFillInsurance className="h-5 w-5 text-primary" /> },
     { label: "Activity", icon: <MdOutlineNordicWalking className="h-5 w-5 text-primary" /> },
 ];

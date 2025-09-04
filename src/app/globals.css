@@ -24,6 +24,7 @@ body {
   --color-primary: #3ABFF0;
   --color-secondary: #0F1836;
   --color-gray: #747474;  
+  --color-gray-light: #C8C8C8;  
 }
 
 .font-montserrat {
