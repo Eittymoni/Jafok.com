@@ -21,7 +21,7 @@ const TravelTabs: React.FC = () => {
                 {tabs.map((tab) => {
                     const isActive = activeTab === tab.label;
                     return (
-                        <button
+                        <div
                             key={tab.label}
                             onClick={() => setActiveTab(tab.label)}
                             className={`flex items-center gap-2 px-4 py-2 rounded-md text-base transition-all duration-300
@@ -31,7 +31,7 @@ const TravelTabs: React.FC = () => {
                                 className: `${tab.icon.props.className} ${isActive ? "text-white" : "text-primary"}`
                             })}
                             <span>{tab.label}</span>
-                        </button>
+                        </div>
                     );
                 })}
 

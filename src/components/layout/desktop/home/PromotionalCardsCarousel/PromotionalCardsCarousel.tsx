@@ -19,7 +19,7 @@ const cards: CardType[] = [
 function SamplePrevArrow(props: any) {
   const { style, onClick, currentSlide } = props;
   return (
-    <button
+    <div
       onClick={onClick}
       className={`p-2 rounded-full bg-white border border-secondary shadow-md hover:shadow-lg transition-shadow absolute -left-10 top-1/2 transform -translate-y-1/2 z-10 ${
         currentSlide === 0 ? "opacity-30 cursor-not-allowed" : ""
@@ -27,14 +27,14 @@ function SamplePrevArrow(props: any) {
       style={{ ...style }}
     >
       <IoIosArrowBack className="h-5 w-5 text-secondary" />
-    </button>
+    </div>
   );
 }
 // right button
 function SampleNextArrow(props: any) {
   const { className, style, onClick, currentSlide, slideCount } = props;
   return (
-    <button
+    <div
       onClick={onClick}
       className={`p-2 rounded-full bg-white border border-secondary shadow-md hover:shadow-lg transition-shadow absolute -right-10 top-1/2 transform -translate-y-1/2 z-10 ${
         currentSlide >= slideCount - 1 ? "opacity-30 cursor-not-allowed" : ""
@@ -42,7 +42,7 @@ function SampleNextArrow(props: any) {
       style={{ ...style }}
     >
       <IoIosArrowForward className="h-5 w-5 text-secondary" />
-    </button>
+    </div>
   );
 }
 
@@ -65,13 +65,14 @@ const PromotionalCardsCarousel: React.FC = () => {
     <div className="container mx-auto px-10 py-10">
       <Slider {...settings}>
         {cards.map((card) => (
-          <div  className="px-2" key={card.title}>
-            <div className="relative rounded-xl overflow-hidden text-white w-full h-32">
-              <div
-                className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-                style={{ backgroundImage: `url(${card.image})` }}
+          <div className="px-2" key={card.title}>
+            <div className="relative rounded-xl overflow-hidden text-white   h-32">
+              <img 
+                src={card.image} 
+                alt={card.title}
+                className="w-full h-full  "
               />
-              <div className="absolute bottom-1 left-0 right-0 text-white text-center text-2xl  font-bold px-2 py-1 rounded-b-xl z-10">
+              <div className="absolute bottom-1 left-0 right-0 text-white text-center text-2xl font-bold px-2 py-1 rounded-b-xl z-10 bg-opacity-50">
                 {card.title}
               </div>
             </div>

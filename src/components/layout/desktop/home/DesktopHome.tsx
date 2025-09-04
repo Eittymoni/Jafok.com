@@ -2,6 +2,7 @@ import React from 'react';
 import Navbar from '../shared/navbar/Navbar';
 import HeroSection from './heroSection/HeroSection';
 import TravelTabs from './travelTabs/TravelTabs';
+import PromotionalCardsCarousel from './PromotionalCardsCarousel/PromotionalCardsCarousel';
 
 const DesktopHome:React.FC = () => {
   return (
@@ -9,6 +10,7 @@ const DesktopHome:React.FC = () => {
       <Navbar/>
       <HeroSection/>
       <TravelTabs/>
+      <PromotionalCardsCarousel/>
     </div>
   );
 }
