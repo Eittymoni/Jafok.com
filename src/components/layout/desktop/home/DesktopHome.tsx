@@ -4,6 +4,7 @@ import HeroSection from './heroSection/HeroSection';
 import TravelTabs from './travelTabs/TravelTabs';
 import PromotionalCardsCarousel from './PromotionalCardsCarousel/PromotionalCardsCarousel';
 import ExploreJafokComponent from './explore/ExploreJafokComponent';
+import ExclusiveOffers from './exclusiveOffers/ExclusiveOffers';
 
 
 const DesktopHome:React.FC = () => {
@@ -14,6 +15,7 @@ const DesktopHome:React.FC = () => {
       <TravelTabs/>
       <PromotionalCardsCarousel/>
       <ExploreJafokComponent/>
+      <ExclusiveOffers/>
      
     </div>
   );

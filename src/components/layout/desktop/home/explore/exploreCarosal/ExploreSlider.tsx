@@ -73,17 +73,17 @@ const ExploreCarousel: React.FC = () => {
 
   {/* Buttons must be at top-level */}
   <div
-    className="absolute left-0 top-10 z-50  text-white p-2 transition-all duration-200"
+    className="absolute -left-2 top-10 z-50  text-white p-2 transition-all duration-200"
     onClick={() => sliderRef.current?.slickPrev()}
   >
-    <FaChevronLeft size={24} />
+    <FaChevronLeft size={20} />
   </div>
 
   <div
-    className="absolute right-0 top-10 z-50  text-white p-2 transition-all duration-200"
+    className="absolute -right-2 top-10 z-50  text-white p-2 transition-all duration-200"
     onClick={() => sliderRef.current?.slickNext()}
   >
-    <FaChevronRight size={24} />
+    <FaChevronRight size={20} />
   </div>
 
   {/* Slider wrapper */}

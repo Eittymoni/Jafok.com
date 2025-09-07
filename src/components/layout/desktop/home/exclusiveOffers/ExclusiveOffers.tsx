@@ -2,16 +2,12 @@
 
 import Image from "next/image";
 import React, { useState, useRef, useEffect } from "react";
-import { FaLocationArrow } from "react-icons/fa";
 import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
+import { Card } from "./ExclusivOffer.interface";
+import Button from "@/components/ui/button/Button";
 
 const tabs = ["Flight", "Hotel", "Visa", "Insurance", "Activity"];
 
-type Card = {
-  title: string;
-  subtitle: string;
-  img: string;
-};
 
 const flightCards: Card[] = [
   { title: "Qatar Air", subtitle: "SUPER DEALS", img: "/flight1.svg" },
@@ -58,7 +54,6 @@ const cardDataMap: { [key: string]: Card[] } = {
 const ExclusiveOffers: React.FC = () => {
   const [activeTab, setActiveTab] = useState("Flight");
   const cards = cardDataMap[activeTab] || [];
-
   const tabsContainerRef = useRef<HTMLDivElement>(null);
   const [canScrollLeft, setCanScrollLeft] = useState(false);
   const [canScrollRight, setCanScrollRight] = useState(false);
@@ -99,7 +94,7 @@ const ExclusiveOffers: React.FC = () => {
         {/* Tabs with Arrows */}
         <div className="relative flex items-center justify-center max-w-3xl mx-auto mb-10">
           {/* Left arrow - show only on mobile */}
-          <button
+          <Button
             onClick={() => scrollTabs("left")}
             disabled={!canScrollLeft}
             aria-label="Scroll tabs left"
@@ -108,7 +103,7 @@ const ExclusiveOffers: React.FC = () => {
               ${canScrollLeft ? "text-gray-700 hover:bg-gray-100" : "text-gray-300 cursor-not-allowed"}`}
           >
             <FiChevronLeft size={22} />
-          </button>
+          </Button>
 
           {/* Tabs container */}
           <div
@@ -119,10 +114,10 @@ const ExclusiveOffers: React.FC = () => {
               md:overflow-x-visible
               no-scrollbar
             "
-            style={{ scrollbarWidth: "none" }}
+          
           >
             {tabs.map((tab) => (
-              <button
+              <Button
                 key={tab}
                 onClick={() => setActiveTab(tab)}
                 className={`inline-block px-6 py-3 text-sm font-semibold rounded-full whitespace-nowrap transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-[#3ABFF0] ${
@@ -132,12 +127,12 @@ const ExclusiveOffers: React.FC = () => {
                 }`}
               >
                 {tab}
-              </button>
+              </Button>
             ))}
           </div>
 
           {/* Right arrow - show only on mobile */}
-          <button
+          <Button
             onClick={() => scrollTabs("right")}
             disabled={!canScrollRight}
             aria-label="Scroll tabs right"
@@ -146,17 +141,17 @@ const ExclusiveOffers: React.FC = () => {
               ${canScrollRight ? "text-gray-700 hover:bg-gray-100" : "text-gray-300 cursor-not-allowed"}`}
           >
             <FiChevronRight size={22} />
-          </button>
+          </Button>
         </div>
 
         {/* Cards Grid */}
-        <div className="w-full max-w-6xl mx-auto">
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-4 rounded-lg overflow-hidden">
+        <div className="w-full  mx-auto">
+          <div className="grid grid-cols-1  md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-4 rounded-lg overflow-hidden">
             {cards.length > 0 ? (
               cards.map((card, idx) => (
                 <div
                   key={idx}
-                  className="relative group h-52 sm:h-60 md:h-64 bg-gray-900 overflow-hidden rounded-lg shadow-lg hover:scale-105 transform transition-transform duration-300"
+                  className="relative group  h-60 md:h-64 bg-gray-900 overflow-hidden rounded-lg shadow-lg hover:scale-105 transform transition-transform duration-300"
                 >
                   <Image
                     src={card.img}
