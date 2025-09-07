@@ -66,7 +66,7 @@ const PromotionalCardsCarousel: React.FC = () => {
       <Slider {...settings}>
         {cards.map((card) => (
           <div className="px-2" key={card.title}>
-            <div className="relative rounded-xl overflow-hidden text-white   h-32">
+            <div className="relative rounded-xl overflow-hidden text-white  h-32">
               <img 
                 src={card.image} 
                 alt={card.title}

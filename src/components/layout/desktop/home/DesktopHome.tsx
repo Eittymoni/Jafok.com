@@ -3,6 +3,8 @@ import Navbar from '../shared/navbar/Navbar';
 import HeroSection from './heroSection/HeroSection';
 import TravelTabs from './travelTabs/TravelTabs';
 import PromotionalCardsCarousel from './PromotionalCardsCarousel/PromotionalCardsCarousel';
+import ExploreJafokComponent from './explore/ExploreJafokComponent';
+
 
 const DesktopHome:React.FC = () => {
   return (
@@ -11,6 +13,8 @@ const DesktopHome:React.FC = () => {
       <HeroSection/>
       <TravelTabs/>
       <PromotionalCardsCarousel/>
+      <ExploreJafokComponent/>
+     
     </div>
   );
 }

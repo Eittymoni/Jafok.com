@@ -1,0 +1,111 @@
+"use client";
+import React, { useState, useRef } from 'react';
+import Slider from 'react-slick';
+import Image from 'next/image';
+import { FaChevronLeft, FaChevronRight } from 'react-icons/fa';
+import { Slide } from './ExploreCarousel.interface';
+
+// Slide data
+const slides :Slide[] = [
+  {
+    id: 1,
+    title: "PARIS",
+    subtitle: "JAFOK",
+    image: "/Paris.svg",
+    number: "01"
+  },
+  {
+    id: 2,
+    title: "London", 
+    subtitle: "JAFOK",
+    image: "/Hill.svg",
+    number: "02"
+  },
+  {
+    id: 3,
+    title: "PARIS",
+    subtitle: "JAFOK", 
+    image: "/HeroSectionImg.svg",
+    number: "03"
+  },
+  {
+    id: 4,
+    title: "USA",
+    subtitle: "JAFOK",
+    image: "/Paris.svg",
+    number: "04"
+  }
+];
+
+const ExploreCarousel: React.FC = () => {
+  const [currentSlide, setCurrentSlide] = useState(0);
+  const sliderRef = useRef<Slider>(null);
+
+  const settings = {
+    dots: false,
+    infinite: true,
+    speed: 500,
+    slidesToShow: 1,
+    slidesToScroll: 1,
+    autoplay: false,
+    arrows: false,
+    beforeChange: (current: number, next: number) => {
+      setCurrentSlide(next);
+    }
+  };
+
+  const currentSlideData = slides[currentSlide];
+  const prevSlideIndex = currentSlide === 0 ? slides.length - 1 : currentSlide - 1;
+  const nextSlideIndex = currentSlide === slides.length - 1 ? 0 : currentSlide + 1;
+
+  return (
+    <div className="relative w-full">
+  {/* Background next slide */}
+  <div className="absolute inset-0 h-[350px] top-10">
+    <Image
+      src={slides[nextSlideIndex].image}
+      alt="Background"
+      fill
+      className="object-cover"
+    />
+    <div className="absolute inset-0 bg-black/40" />
+  </div>
+
+  {/* Buttons must be at top-level */}
+  <div
+    className="absolute left-0 top-10 z-50  text-white p-2 transition-all duration-200"
+    onClick={() => sliderRef.current?.slickPrev()}
+  >
+    <FaChevronLeft size={24} />
+  </div>
+
+  <div
+    className="absolute right-0 top-10 z-50  text-white p-2 transition-all duration-200"
+    onClick={() => sliderRef.current?.slickNext()}
+  >
+    <FaChevronRight size={24} />
+  </div>
+
+  {/* Slider wrapper */}
+  <div className=" mx-auto px-6 relative z-10">
+    <Slider {...settings} ref={sliderRef}>
+      {slides.map((slide) => (
+        <div key={slide.id}>
+          <div className="relative aspect-[3/4] rounded-lg shadow-2xl">
+            <Image src={slide.image} alt={slide.title} fill className="object-cover" />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent" />
+            <div className="absolute inset-0 flex flex-col justify-center items-center text-white">
+              <h1 className="text-4xl md:text-5xl font-bold drop-shadow-lg">{slide.title}</h1>
+              <h2 className="text-lg md:text-xl font-light opacity-90">{slide.subtitle}</h2>
+            </div>
+          </div>
+        </div>
+      ))}
+    </Slider>
+  </div>
+</div>
+
+  );
+};
+
+export default ExploreCarousel;
