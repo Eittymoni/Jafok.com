@@ -43,9 +43,7 @@ const ExploreJafokComponent: React.FC = () => {
                 in <strong>Praris</strong>.
               </p>
               <Button
-              border='border border-secondary'
-              bgColor='bg-white'
-              className='px-6 py-2'
+              className='px-6 py-2 border border-secondary bg-white'
               >
                 Book Now
               </Button>

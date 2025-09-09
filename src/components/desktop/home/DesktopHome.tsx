@@ -9,6 +9,7 @@ import PopularDestination from './popularDestination/PopularDestination';
 import Footer from '@/components/layout/desktop/shared/footer/Footer';
 
 
+
 const DesktopHome:React.FC = () => {
   return (
     <div>

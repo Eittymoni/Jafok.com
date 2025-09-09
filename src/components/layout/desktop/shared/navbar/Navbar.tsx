@@ -49,20 +49,14 @@ const Navbar: React.FC = () => {
             {/* Action Buttons */}
             <div className="flex items-center gap-4">
               <Button
-                bgColor="bg-white"
-                textColor="text-primary"
-                rounded="rounded-full"
-                border="border border-black"
-                className="px-4 py-1 text-xs font-semibold"
+  
+                className="px-4 py-1 text-xs font-semibold bg-white text-primary rounded-full border border-black"
               >
                 Find My Trip
               </Button>
 
               <Button
-                bgColor="bg-white"
-                rounded="rounded-full"
-                border="border border-black"
-                className="px-2 py-1"
+                className="px-2 py-1 bg-white  rounded-full border border-black "
                 icon={
                   <Image
                     src="/usFlag.svg"
@@ -73,20 +67,15 @@ const Navbar: React.FC = () => {
                 }
               />
               <Button
-                bgColor="bg-white"
-                textColor="text-secondary"
-                rounded="rounded-full"
-                border="border border-black"
-                className="px-4 py-1 text-xs font-semibold">
+        
+                className="px-4 py-1 text-xs font-semibold bg-white rounded-full border border-black">
                 Help
               </Button>
 
 
               {/* VIP Button */}
               <Button
-                rounded="rounded-full"
-                border="border border-black"
-                className="px-3 py-1 flex items-center gap-2"
+                className="px-3 py-1 flex items-center gap-2 rounded-full border border-black"
               >
                 {/* Left label */}
                 <div className="bg-black text-white px-2 py-1 rounded-full text-xs font-bold">

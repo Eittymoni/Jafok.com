@@ -7,12 +7,12 @@ import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 
 const cards: CardType[] = [
-  { title: "Amex - 5% Off", image: "/Amex.svg" },
+  { title: "Amex - 5% Off", image: "/AmexCard.svg" },
   { title: "Visa - 5% Off", image: "/Gpay.svg" },
   { title: "Gpay - 10% Off", image: "/Visa.svg" },
-  { title: "Visa - 5% Off", image: "/Amex.svg" },
+  { title: "Visa - 5% Off", image: "/AmexCard.svg" },
   { title: "Gpay - 5% Off", image: "/Gpay.svg" },
-  { title: "Amex - 5% Off", image: "/Amex.svg" },
+  { title: "Amex - 5% Off", image: "/AmexCard.svg" },
 
 ];
 // left button
