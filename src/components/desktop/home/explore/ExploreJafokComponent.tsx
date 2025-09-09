@@ -37,20 +37,20 @@ const ExploreJafokComponent: React.FC = () => {
                                 <SlPlane className="h-6 w-6 text-white" />
                             </div>
                         </div>
-                         <p className="text-base text-secondary pt-3 pb-3">
-                Discover and book unique experiences  <strong>Paris</strong> hosted by local
-                experts. Find one-of-a-kind activities hosted by local experts
-                in <strong>Praris</strong>.
-              </p>
-              <Button
-              className='px-6 py-2 border border-secondary bg-white'
-              >
-                Book Now
-              </Button>
+                        <p className="text-base text-secondary pt-3 pb-3">
+                            Discover and book unique experiences  <strong>Paris</strong> hosted by local
+                            experts. Find one-of-a-kind activities hosted by local experts
+                            in <strong>Praris</strong>.
+                        </p>
+                        <Button
+                            className='px-6 py-2 border border-secondary bg-white'
+                        >
+                            Book Now
+                        </Button>
                     </div>
 
                     <div className="md:w-1/3 w-full">
-<ExploreCarousel/>
+                        <ExploreCarousel />
                     </div>
                 </div>
 

@@ -5,6 +5,7 @@ import { IoIosArrowBack, IoIosArrowForward } from 'react-icons/io';
 import Slider from "react-slick";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
+import Image from 'next/image';
 
 const cards: CardType[] = [
   { title: "Amex - 5% Off", image: "/AmexCard.svg" },
@@ -67,9 +68,11 @@ const PromotionalCardsCarousel: React.FC = () => {
         {cards.map((card) => (
           <div className="px-2" key={card.title}>
             <div className="relative rounded-xl overflow-hidden text-white  h-32">
-              <img 
+              <Image
                 src={card.image} 
                 alt={card.title}
+                width={200}
+                height={195}
                 className="w-full h-full  "
               />
               <div className="absolute bottom-1 left-0 right-0 text-white text-center text-2xl font-bold px-2 py-1 rounded-b-xl z-10 bg-opacity-50">

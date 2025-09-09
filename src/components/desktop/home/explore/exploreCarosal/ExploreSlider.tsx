@@ -61,7 +61,7 @@ const ExploreCarousel: React.FC = () => {
   return (
     <div className="relative w-full">
   {/* Background next slide */}
-  <div className="absolute inset-0 h-[350px] top-10">
+  <div className="absolute inset-0 md:h-[300px] h-[250px] md:top-12 top-10">
     <Image
       src={slides[nextSlideIndex].image}
       alt="Background"

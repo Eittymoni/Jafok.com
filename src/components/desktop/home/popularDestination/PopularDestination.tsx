@@ -13,7 +13,10 @@ const destinations: PopularDestinationCarouselItem[] = [
 
 const PopularDestination : React.FC = () => {
   return (
-    <div className='py-10 relative pb-25 bg-gradient-to-b from-white via-white to-primary '>
+
+
+    <div className='py-10 relative pb-25 bg-gradient-to-b from-white to-primary '>
+     
         <div className="container mx-auto">
         <div className=" flex justify-center items-center">
             <Image src="/PopularDestination.svg" alt="Popular Destination" width={600} height={95} />
