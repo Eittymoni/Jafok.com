@@ -37,7 +37,7 @@ const ExploreJafokComponent: React.FC = () => {
                                 <SlPlane className="h-6 w-6 text-white" />
                             </div>
                         </div>
-                         <p className="text-lg text-secondary pt-3 pb-3">
+                         <p className="text-base text-secondary pt-3 pb-3">
                 Discover and book unique experiences  <strong>Paris</strong> hosted by local
                 experts. Find one-of-a-kind activities hosted by local experts
                 in <strong>Praris</strong>.

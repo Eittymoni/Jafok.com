@@ -88,7 +88,7 @@ const ExclusiveOffers: React.FC = () => {
       <div className="container mx-auto px-4">
         {/* Header */}
         <div className="flex justify-center mb-10">
-         <Image src="/ExclusiveOffer.svg" alt="Exclusive Offers" width={450} height={96} />
+          <Image src="/ExclusiveOffer.svg" alt="Exclusive Offers" width={450} height={96} />
         </div>
 
         {/* Tabs with Arrows */}
@@ -114,17 +114,16 @@ const ExclusiveOffers: React.FC = () => {
               md:overflow-x-visible
               no-scrollbar
             "
-          
+
           >
             {tabs.map((tab) => (
               <Button
                 key={tab}
                 onClick={() => setActiveTab(tab)}
-                className={`inline-block px-6 py-3 text-sm font-semibold rounded-full whitespace-nowrap transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-[#3ABFF0] ${
-                  activeTab === tab
+                className={`inline-block px-6 py-3 text-sm font-semibold rounded-full whitespace-nowrap transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-[#3ABFF0] ${activeTab === tab
                     ? "bg-white text-gray-900 shadow-lg"
                     : "text-gray-600 hover:text-gray-900 hover:bg-gray-50"
-                }`}
+                  }`}
               >
                 {tab}
               </Button>
@@ -136,7 +135,7 @@ const ExclusiveOffers: React.FC = () => {
             onClick={() => scrollTabs("right")}
             disabled={!canScrollRight}
             aria-label="Scroll tabs right"
-            className={`absolute right-0 z-20 p-3 rounded-full bg-white shadow-md transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-[#3ABFF0] 
+            className={`absolute right-0 z-20 p-3 rounded-full bg-white shadow-md transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-primary 
               flex md:hidden
               ${canScrollRight ? "text-gray-700 hover:bg-gray-100" : "text-gray-300 cursor-not-allowed"}`}
           >
@@ -151,34 +150,28 @@ const ExclusiveOffers: React.FC = () => {
               cards.map((card, idx) => (
                 <div
                   key={idx}
-                  className="relative group  h-60 md:h-64 bg-gray-900 overflow-hidden rounded-lg shadow-lg hover:scale-105 transform transition-transform duration-300"
+                  className="relative group h-60 md:h-64 bg-gray-900 rounded-lg overflow-hidden shadow-lg"
                 >
-                  <Image
-                    src={card.img}
-                    alt={card.title}
-                    width={400}
-                    height={300}
-                    className="w-full h-full object-cover grayscale-50 opacity-75 group-hover:opacity-50 transition-opacity duration-300 rounded-lg"
-                    loading="lazy"
-                  />
-
-                  <div className="absolute inset-0 flex flex-col justify-between p-4">
-                    <div>
-                      <p className="text-[#3ABFF0] text-xs font-semibold uppercase tracking-wide">
-                        {card.subtitle}
-                      </p>
-                      <h3 className="text-white text-lg font-bold mt-1 leading-tight">
-                        {card.title}
-                      </h3>
-                    </div>
-
-                    <div className="flex justify-end">
-                      <button className="bg-white bg-opacity-25 hover:bg-opacity-40 text-gray-900 px-3 py-1 rounded text-xs font-semibold transition duration-200">
-                        View Deal
-                      </button>
-                    </div>
+                  <div className="w-full h-full transform transition-transform duration-300 group-hover:scale-105">
+                    <Image
+                      src={card.img}
+                      alt={card.title}
+                      width={400}
+                      height={300}
+                      className="w-full h-full object-cover opacity-75 group-hover:opacity-50 transition-opacity duration-300"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div className="absolute inset-0 flex flex-col justify-center items-center p-4">
+                    <p className="text-primary text-xs font-semibold uppercase tracking-wide">
+                      {card.subtitle}
+                    </p>
+                    <h3 className="text-white text-lg font-bold mt-1 leading-tight">
+                      {card.title}
+                    </h3>
                   </div>
                 </div>
+
               ))
             ) : (
               <div className="col-span-full text-center py-12">

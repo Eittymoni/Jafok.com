@@ -1,4 +1,4 @@
-import DesktopHome from "@/components/layout/desktop/home/DesktopHome";
+import DesktopHome from "@/components/desktop/home/DesktopHome";
 
 export default function Home() {
   return (

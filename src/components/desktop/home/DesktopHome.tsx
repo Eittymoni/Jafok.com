@@ -1,10 +1,12 @@
 import React from 'react';
-import Navbar from '../shared/navbar/Navbar';
+import Navbar from '../../layout/desktop/shared/navbar/Navbar';
 import HeroSection from './heroSection/HeroSection';
 import TravelTabs from './travelTabs/TravelTabs';
 import PromotionalCardsCarousel from './PromotionalCardsCarousel/PromotionalCardsCarousel';
 import ExploreJafokComponent from './explore/ExploreJafokComponent';
 import ExclusiveOffers from './exclusiveOffers/ExclusiveOffers';
+import PopularDestination from './popularDestination/PopularDestination';
+import Footer from '@/components/layout/desktop/shared/footer/Footer';
 
 
 const DesktopHome:React.FC = () => {
@@ -16,11 +18,12 @@ const DesktopHome:React.FC = () => {
       <PromotionalCardsCarousel/>
       <ExploreJafokComponent/>
       <ExclusiveOffers/>
+      <PopularDestination/>
+      <Footer/>
      
     </div>
   );
 }
-
 export default DesktopHome;
 
 
