@@ -108,8 +108,8 @@ const ExclusiveOffers: React.FC = () => {
           {/* Tabs container */}
           <div
             ref={tabsContainerRef}
-            className="flex space-x-5 whitespace-nowrap rounded-full bg-[#00000017] shadow-inner scroll-smooth
-              px-16 py-2
+            className="flex space-x-5 whitespace-nowrap rounded-full bg-[rgba(0,0,0,0.09)] shadow-inner scroll-smooth
+              px-5 py-2
               overflow-x-auto sm:overflow-x-auto
               md:overflow-x-visible
               no-scrollbar

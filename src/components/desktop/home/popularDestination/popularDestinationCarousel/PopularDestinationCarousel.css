@@ -12,10 +12,12 @@
   height: 300px;
   border: 2px solid transparent; 
   border-radius: 20px; 
+    overflow: hidden; 
 }
 
 .swiper-slide img {
   display: block;
   width: 100%;
   border-radius: 20px;
+   object-fit: cover; 
 }
