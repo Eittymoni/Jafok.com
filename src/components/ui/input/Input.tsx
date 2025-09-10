@@ -1,8 +1,16 @@
 "use client";
 import React from "react";
 import clsx from "clsx";
-import { InputProps } from "./Input.interface";
 
+ interface InputProps extends React.InputHTMLAttributes<HTMLInputElement> {
+  htmlFor?: string;
+  label?: string;
+  name: string;
+  type?: string;
+  className?: string;
+  placeholder?: string;
+  required?: boolean;
+}
 
 
 const Input: React.FC<InputProps> = ({

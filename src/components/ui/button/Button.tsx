@@ -1,7 +1,17 @@
 " use client"
 import React from "react";
 import clsx from "clsx";
-import { ButtonProps } from "./Button.interface";
+
+
+ interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
+  bgColor?: string;
+  textColor?: string;
+  rounded?: string;
+  border?: string;
+  icon?: React.ReactNode; 
+  children?: React.ReactNode;
+  className?: string;
+}
 
 const Button: React.FC<ButtonProps> = ({
   children,

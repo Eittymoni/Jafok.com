@@ -116,18 +116,28 @@ const ExclusiveOffers: React.FC = () => {
             "
 
           >
-            {tabs.map((tab) => (
+            {tabs.map((tab, idx) => (
               <Button
                 key={tab}
                 onClick={() => setActiveTab(tab)}
-                className={`inline-block px-6 py-3 text-sm font-semibold rounded-full whitespace-nowrap transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-[#3ABFF0] ${activeTab === tab
-                    ? "bg-white text-gray-900 shadow-lg"
-                    : "text-gray-600 hover:text-gray-900 hover:bg-gray-50"
-                  }`}
+                className={`relative inline-block px-6 py-3 text-sm font-semibold whitespace-nowrap overflow-hidden transition-colors duration-200 
+      ${idx !== tabs.length - 1 ? "border-r-2" : "border-r-0"}`}
               >
-                {tab}
+                {/* Background layer - only visible when active */}
+                {activeTab === tab && (
+                  <span className="absolute inset-[4px] bg-white rounded-full "></span>
+                )}
+
+                {/* Actual text */}
+                <span
+                  className={`relative z-10 ${activeTab === tab ? "text-secondary" : "text-gray-600 hover:text-gray-900"
+                    }`}
+                >
+                  {tab}
+                </span>
               </Button>
             ))}
+
           </div>
 
           {/* Right arrow - show only on mobile */}
