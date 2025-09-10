@@ -7,6 +7,7 @@ import ExploreJafokComponent from './explore/ExploreJafokComponent';
 import ExclusiveOffers from './exclusiveOffers/ExclusiveOffers';
 import PopularDestination from './popularDestination/PopularDestination';
 import Footer from '@/components/layout/desktop/shared/footer/Footer';
+import FlightSearch from './travelTabs/flightSearch/FlightSearch';
 
 
 
@@ -16,6 +17,7 @@ const DesktopHome:React.FC = () => {
       <Navbar/>
       <HeroSection/>
       <TravelTabs/>
+      <FlightSearch/>
       <PromotionalCardsCarousel/>
       <ExploreJafokComponent/>
       <ExclusiveOffers/>

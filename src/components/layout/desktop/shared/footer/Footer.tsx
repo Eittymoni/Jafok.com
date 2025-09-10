@@ -7,11 +7,11 @@ import SubscribeNewsletters from './subscribeNewsletters/SubscribeNewsletters';
 
 const Footer: React.FC = () => {
   return (
-    <footer className="relative text-white py-10 overflow-hidden bg-secondary">
-        {/* <div className="mt-[-50px] flex justify-center">
-            <SubscribeNewsletters/>
-        </div> */}
-      <div className="container mx-auto px-4 relative z-10">
+    <footer className="relative text-white py-10  bg-secondary">
+        <div className="absolute w-full z-20  transform -translate-y-1/2 ">
+          <SubscribeNewsletters />
+        </div>
+      <div className="container mx-auto px-4 relative z-10 pt-20">
         <div className="pt-20 flex flex-col md:flex-row md:justify-between gap-10">
           {/* Logo and IATA Section */}
           <div className="flex flex-col items-start gap-4">
