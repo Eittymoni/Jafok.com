@@ -22,7 +22,10 @@ const DesktopHome:React.FC = () => {
       <ExclusiveOffers/>
       <PopularDestination/>
       <Footer/>
-     
+
+
+
+
     </div>
   );
 }

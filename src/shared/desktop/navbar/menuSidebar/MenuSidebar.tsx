@@ -56,8 +56,8 @@ const menuItems: MenuItem[] = [
 const MenuSidebar: React.FC<MenuSidebarProps> = ({ isOpen, onClose }) => {
   const pathname = usePathname();
   const theme = useTheme();
-  const isSmUp = useMediaQuery(theme.breakpoints.up('sm'));
-  const anchorSide = isSmUp ? 'right' : 'left';
+const isMdUp = useMediaQuery('(min-width:728px)');
+  const anchorSide = isMdUp ? 'right' : 'left';
 
   return (
     <Drawer anchor={anchorSide} open={isOpen} onClose={onClose}>

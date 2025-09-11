@@ -1,15 +1,15 @@
-
 @import "tailwindcss";
 
 :root {
   --background: #ffffff;
   --foreground: #ffffff;
-   --font-poppins: 'Poppins', sans-serif;
+  --font-poppins: 'Poppins', sans-serif;
   --font-inter: 'Inter', sans-serif;
   --font-manrope: 'Manrope', sans-serif;
   --font-montserrat: 'Montserrat', sans-serif;
   --font-belanosima: 'Belanosima', sans-serif;
 }
+
 body {
   font-family: var(--font-poppins);
 }
@@ -23,25 +23,28 @@ body {
   --breakpoint-xl: 1200px;
   --color-primary: #3ABFF0;
   --color-secondary: #0F1836;
-  --color-gray: #747474;  
-  --color-gray-light: #C8C8C8;  
+  --color-gray: #747474;
+  --color-gray-light: #C8C8C8;
 }
 
 .font-montserrat {
   font-family: var(--font-montserrat);
 }
+
 .font-manrope {
   font-family: var(--font-manrope);
 }
+
 .font-inter {
   font-family: var(--font-inter);
 }
+
 .font-belanosima {
   font-family: var(--font-belanosima);
 }
 
 /* hero section background Image */
-.Hero-bg{
+.Hero-bg {
   background-image: url('/HeroSectionImg.svg');
   background-size: cover;
   background-position: center;
@@ -49,4 +52,26 @@ body {
   height: 450px;
 }
 
+/* .popularDestination-bg {
+  background-image: url('/popularDestinationBg.svg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 900px !important;
+  margin: 100px 0px;
+} */
 
+.box {
+  position: relative;
+  height: 300px;
+  overflow: hidden;
+}
+
+.box svg {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 500px; /* wave height adjust করো */
+}
