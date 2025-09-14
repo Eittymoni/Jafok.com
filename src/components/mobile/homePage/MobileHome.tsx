@@ -1,12 +1,22 @@
 import React from 'react'
-import MobileNavbar from './mobileNavbar/MobileNavbar'
 import HowToBook from './howToBook/HowToBook'
+import RecentActivities from './recentActivities/RecentActivities'
+import UpToDiscount from './upToDiscount/UpToDiscount'
+import MobileNavbar from '@/shared/mobile/mobileNavbar/MobileNavbar'
+import MobileFooterMenu from '@/shared/mobile/mobileFooter/mobileFooterMenu/MobileFooterMenu'
+import ExploreWithJafok from './exploreWithJafok/ExploreWithJafok'
 
 const MobileHome :React.FC  = () => {
   return (
     <div>
       <MobileNavbar/>
       <HowToBook/>
+      <RecentActivities/>
+      <UpToDiscount/>
+      <ExploreWithJafok/>
+
+      <MobileFooterMenu/>
+
     </div>
   )
 }

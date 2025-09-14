@@ -8,7 +8,7 @@ export default function Home() {
       <div className="hidden md:block">
     <DesktopHome/>
    </div>
-   <div className="md:hidden overflow-x-hidden">
+   <div className= "block md:hidden overflow-x-hidden">
     <MobileHome/>
    </div>
     </div>

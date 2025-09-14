@@ -61,7 +61,7 @@ const ExploreCarousel: React.FC = () => {
   return (
     <div className="relative w-full">
   {/* Background next slide */}
-  <div className="absolute inset-0 md:h-[300px] h-[250px] md:top-12 top-10">
+  <div className="absolute inset-0 md:h-[300px] h-[350px] md:top-12 top-10">
     <Image
       src={slides[nextSlideIndex].image}
       alt="Background"
@@ -73,21 +73,21 @@ const ExploreCarousel: React.FC = () => {
 
   {/* Buttons must be at top-level */}
   <div
-    className="absolute -left-2 top-10 z-50  text-white p-2 transition-all duration-200"
+    className="absolute md:-left-2 left-1 md:top-10 top-[200px] z-50  text-white p-2 transition-all duration-200"
     onClick={() => sliderRef.current?.slickPrev()}
   >
     <FaChevronLeft size={20} />
   </div>
 
   <div
-    className="absolute -right-2 top-10 z-50  text-white p-2 transition-all duration-200"
+    className="absolute md:-right-2 right-1 md:top-10 top-[200px] z-50  text-white p-2 transition-all duration-200"
     onClick={() => sliderRef.current?.slickNext()}
   >
     <FaChevronRight size={20} />
   </div>
 
   {/* Slider wrapper */}
-  <div className=" mx-auto px-6 relative z-10">
+  <div className="w-full max-w-sm mx-auto px-6 relative z-10">
     <Slider {...settings} ref={sliderRef}>
       {slides.map((slide) => (
         <div key={slide.id}>

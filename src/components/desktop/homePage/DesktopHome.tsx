@@ -23,9 +23,6 @@ const DesktopHome:React.FC = () => {
       <PopularDestination/>
       <Footer/>
 
-
-
-
     </div>
   );
 }

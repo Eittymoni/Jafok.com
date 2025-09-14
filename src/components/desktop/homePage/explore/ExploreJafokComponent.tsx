@@ -1,6 +1,6 @@
 import Image from 'next/image'
 import React from 'react'
-import ExploreCarousel from './exploreCarosal/ExploreSlider'
+import ExploreCarousel from './exploreCarosal/ExploreCarosal'
 
 import { SlPlane } from 'react-icons/sl'
 import Button from '@/components/ui/button/Button'
