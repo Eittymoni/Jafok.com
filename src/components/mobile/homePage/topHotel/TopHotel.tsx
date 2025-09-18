@@ -132,7 +132,7 @@ function ResortCard({ resort }: { resort: any }) {
 
       {/*  Button*/}
       <div className="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2 z-50">
-        <Button className='bg-[#FFBA00] text-black px-2 py-1 rounded-md text-xs font-semibold flex items-center gap-1 hover:bg-yellow-500 transition'>
+        <Button className='bg-[#FFBA00] text-black px-2 py-1 rounded-md text-[10px] font-semibold flex items-center gap-1 hover:bg-yellow-500 transition'>
           <FaArrowUp className="rotate-45" />
           Book Now
         </Button>

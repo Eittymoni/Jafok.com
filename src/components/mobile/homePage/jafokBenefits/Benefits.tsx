@@ -6,9 +6,14 @@ import Image from 'next/image';
 import Button from '@/components/ui/button/Button';
 
 
-
+interface Slide {
+  title: string;
+  subtitle: string;
+  footer: string;
+  image: string;
+}
 // Example slide data
-const slidesData = [
+const slidesData: Slide[] = [
   {
     title: 'JAFOK Member Benefits',
     subtitle:
@@ -21,10 +26,10 @@ const slidesData = [
     subtitle:
       'Get access to exclusive deals and discounts on flights and packages. Never miss a chance to save!',
     footer: 'Join JAFOK to enjoy these special offers!',
-     image: "/benefit.svg",
+    image: "/benefit.svg",
   },
-  // Add as many slides as you want
 ];
+
 
 const Benefits :React.FC = () => {
   const [currentSlide, setCurrentSlide] = useState(0);
