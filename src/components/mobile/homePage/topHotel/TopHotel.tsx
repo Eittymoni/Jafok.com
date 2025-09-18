@@ -38,7 +38,7 @@ function Arrow({
   );
 }
 
-const TopHotel = () => {
+const TopHotel:React.FC = () => {
   const settings: import('react-slick').Settings = {
     dots: false,
     infinite: true,
