@@ -6,7 +6,6 @@ import Image from 'next/image';
 import { FaArrowUp, FaHeart, FaRegHeart } from 'react-icons/fa';
 import { IoIosStar } from 'react-icons/io';
 
-
 import 'slick-carousel/slick/slick.css';
 import 'slick-carousel/slick/slick-theme.css';
 import Button from '@/components/ui/button/Button';
@@ -25,7 +24,7 @@ function Arrow({
 }) {
   const Icon = dir === 'prev' ? BiChevronLeft : BiChevronRight;
   return (
-    <button
+    <Button
       aria-label={dir === 'prev' ? 'Previous' : 'Next'}
       onClick={onClick}
       className={`absolute top-1/2 -translate-y-1/2 z-20 
@@ -34,7 +33,7 @@ function Arrow({
         border border-gray-200`}
     >
       <Icon className="h-5 w-5" />
-    </button>
+    </Button>
   );
 }
 
@@ -131,7 +130,7 @@ function ResortCard({ resort }: { resort: any }) {
         </div>
       </div>
 
-      {/*  */}
+      {/*  Button*/}
       <div className="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2 z-50">
         <Button className='bg-[#FFBA00] text-black px-2 py-1 rounded-md text-xs font-semibold flex items-center gap-1 hover:bg-yellow-500 transition'>
           <FaArrowUp className="rotate-45" />

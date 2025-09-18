@@ -13,7 +13,7 @@ const PopularDestination: React.FC = () => {
     alt="Popular Destination"
     width={600}  
     height={95}  
-    className=" w-60  md:w-[600px] h-auto"
+    className=" w-60  md:w-[600px] md:h-[95px] h-[45px]"
   />
 
       </div>
