@@ -5,11 +5,11 @@ import PopularDestinationCarousel from './popularDestinationCarousel/PopularDest
 
 const PopularDestination: React.FC = () => {
   return (
-    <div className='py-10 relative bg-gradient-to-b from-white to-primary  '>
+    <div className='py-10 relative bg-gradient-to-b from-white to-primary'>
       <div className=" flex justify-center items-center ">
         <Image src="/PopularDestination.svg" alt="Popular Destination" width={600} height={95} />
       </div>
-      <div className=" ">
+      <div className="">
       
         <div className="container mx-auto">
           <PopularDestinationCarousel />

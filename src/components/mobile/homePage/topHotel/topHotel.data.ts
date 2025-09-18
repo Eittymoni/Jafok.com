@@ -1,0 +1,48 @@
+import { Resort } from "./topHotel.type";
+
+export  const resorts: Resort[] = [
+  {
+    id: '1',
+    name: 'Modern Resort',
+    image: '/nature-2.jpg',
+    address: "Ostad Jahangir Road, Cox's Bazar 4700",
+    rating: 5,
+    reviews: 250,
+    originalPrice: 3000,
+    discountedPrice: 2500,
+    isFavorite: false,
+  },
+  {
+    id: '2',
+    name: 'Sayeman Beach Resort',
+    image: '/nature-3.jpg',
+    address: "Marine Drive, Road, Cox's Bazar 4700",
+    rating: 5,
+    reviews: 250,
+    originalPrice: 3000,
+    discountedPrice: 2500,
+    isFavorite: true,
+  },
+   {
+    id: '3',
+    name: 'Modern Resort',
+ image: '/nature-4.jpg',
+    address: "Ostad Jahangir Road, Cox's Bazar 4700",
+    rating: 5,
+    reviews: 250,
+    originalPrice: 3000,
+    discountedPrice: 2500,
+    isFavorite: false,
+  },
+   {
+    id: '4',
+    name: 'Sayeman Beach Resort',
+    image: '/nature-2.jpg',
+    address: "Marine Drive, Road, Cox's Bazar 4700",
+    rating: 5,
+    reviews: 250,
+    originalPrice: 3000,
+    discountedPrice: 2500,
+    isFavorite: true,
+  },
+];

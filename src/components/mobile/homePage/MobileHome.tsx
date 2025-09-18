@@ -5,6 +5,7 @@ import UpToDiscount from './upToDiscount/UpToDiscount'
 import MobileNavbar from '@/shared/mobile/mobileNavbar/MobileNavbar'
 import MobileFooterMenu from '@/shared/mobile/mobileFooter/mobileFooterMenu/MobileFooterMenu'
 import ExploreWithJafok from './exploreWithJafok/ExploreWithJafok'
+import TopHotel from './topHotel/TopHotel'
 
 const MobileHome :React.FC  = () => {
   return (
@@ -12,6 +13,7 @@ const MobileHome :React.FC  = () => {
       <MobileNavbar/>
       <HowToBook/>
       <RecentActivities/>
+      <TopHotel/>
       <UpToDiscount/>
       <ExploreWithJafok/>
 
