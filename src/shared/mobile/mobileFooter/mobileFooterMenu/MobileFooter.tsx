@@ -8,9 +8,7 @@ const MobileFooter:React.FC = () => {
     return (
         <footer className=" relative mt-20">
             <div
-                className="relative py-10 mobileFooter-bg "
-        
-            >
+                className="relative py-10 mobileFooter-bg " >
             </div>
 
             <div className=" absolute z-10 mx-auto px-10 bg-[#0A142F] top-10 py-5 w-full text-white ">

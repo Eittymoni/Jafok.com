@@ -78,5 +78,9 @@ body {
   background-position: center;
   background-repeat: no-repeat;
   height: 220px !important;
-  
+}
+@media (min-width: 768px) {
+  .mobileFooter-bg {
+    height: 700px !important;
+  }
 }
