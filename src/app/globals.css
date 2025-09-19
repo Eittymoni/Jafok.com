@@ -53,11 +53,12 @@ body {
 }
 
 /* .popularDestination-bg {
-  background-image: url('/destinationBg.svg');
+  background-image: url('/popularDestinationBg.svg');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
   height: 750px !important;
+  width: 2000px;
 } */
 
 /* explore with Jafok */
@@ -68,4 +69,14 @@ body {
   background-repeat: no-repeat;
   height: 250px;
 
+}
+/* mobile Footer bg */
+
+.mobileFooter-bg {
+  background-image: url('/FooterBg.svg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 220px !important;
+  
 }

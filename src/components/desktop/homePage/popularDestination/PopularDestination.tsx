@@ -18,7 +18,7 @@ const PopularDestination: React.FC = () => {
 
       </div>
       <div className="">
-      
+    
         <div className="container mx-auto px-4">
           <PopularDestinationCarousel />
 

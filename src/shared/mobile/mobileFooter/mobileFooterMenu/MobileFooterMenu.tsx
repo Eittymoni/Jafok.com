@@ -36,7 +36,7 @@ const MobileFooterMenu: React.FC = () => {
   ];
 
   return (
-    <div className="flex justify-around items-center bg-secondary text-white py-4 relative">
+    <div className="flex justify-around items-center bg-secondary text-white py-4 relative mt-[600px] px-5">
       {navItems.map((item) => (
         <NavItem
           key={item.href}
@@ -69,7 +69,7 @@ function NavItem({ href, icon, label, active }: NavItemProps) {
       {active && (
         <>
           {/* Curved Slice */}
-          <div className="absolute -top-5 left-1/2 -translate-x-1/2 w-24 h-14 bg-[#35C8FF] rounded-b-full z-0 transition-all duration-300"></div>
+          <div className="absolute -top-4 left-1/2 -translate-x-1/2 w-24 h-14 bg-[#35C8FF] rounded-b-full z-0 transition-all duration-300"></div>
 
           {/* Circle */}
           <div className="absolute -top-6 left-1/2 -translate-x-1/2 w-14 h-14 bg-secondary rounded-full border-2 z-10 transition-all duration-300"></div>

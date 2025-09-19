@@ -9,6 +9,7 @@ import TopHotel from './topHotel/TopHotel'
 import PopularDestination from '@/components/desktop/homePage/popularDestination/PopularDestination'
 import Benefits from './jafokBenefits/Benefits'
 import SuperDeal from './suparDeal/SuperDeal'
+import MobileFooter from '@/shared/mobile/mobileFooter/mobileFooterMenu/MobileFooter'
 
 const MobileHome :React.FC  = () => {
   return (
@@ -22,7 +23,7 @@ const MobileHome :React.FC  = () => {
       <ExploreWithJafok/>
       <Benefits/>
       <SuperDeal/>
-
+<MobileFooter/>
       <MobileFooterMenu/>
 
     </div>
