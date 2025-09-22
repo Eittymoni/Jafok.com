@@ -7,7 +7,14 @@ import 'slick-carousel/slick/slick-theme.css';
 import { FaAnglesDown } from 'react-icons/fa6';
 import Button from '@/components/ui/button/Button';
 
-const slides = [
+interface Slide {
+  id: number;
+  title: string;
+  subtitle: string;
+  image: string;
+}
+
+const slides: Slide[] = [
   {
     id: 1,
     title: 'SUPER DEALS',
@@ -18,7 +25,7 @@ const slides = [
     id: 2,
     title: 'SUPER DEALS',
     subtitle: 'Emirates',
-image:'/flight2.svg',
+    image:'/flight2.svg',
   },
   {
     id: 3,

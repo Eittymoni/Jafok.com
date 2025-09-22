@@ -52,14 +52,14 @@ body {
   height: 450px;
 }
 
-/* .popularDestination-bg {
+.popularDestination-bg {
   background-image: url('/popularDestinationBg.svg');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  height: 750px !important;
-  width: 2000px;
-} */
+  height: 900px !important;
+
+}
 
 /* explore with Jafok */
 .explore-bg{

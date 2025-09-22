@@ -7,6 +7,7 @@ import ExploreJafokComponent from './explore/ExploreJafokComponent';
 import ExclusiveOffers from './exclusiveOffers/ExclusiveOffers';
 import PopularDestination from './popularDestination/PopularDestination';
 import Footer from '@/shared/desktop/footer/Footer';
+import TourPackages from './tourPackages/TourPackages';
 
 
 
@@ -20,6 +21,7 @@ const DesktopHome:React.FC = () => {
       <PromotionalCardsCarousel/>
       <ExploreJafokComponent/>
       <ExclusiveOffers/>
+      <TourPackages/>
       <PopularDestination/>
       <Footer/>
 
