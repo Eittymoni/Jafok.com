@@ -6,6 +6,7 @@ import React, { useState } from 'react';
 import { HiMenuAlt3 } from 'react-icons/hi';
 import MenuSidebar from './menuSidebar/MenuSidebar';
 import Button from '@/components/ui/button/Button';
+import logo from '../../../../public/Logo.svg'
 
 const Navbar: React.FC = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -17,7 +18,8 @@ const Navbar: React.FC = () => {
           {/* Logo */}
           <Link href='/' className="flex items-center flex-shrink-0">
             <Image
-              src={'/logo.svg'}
+              src={logo}
+              placeholder='blur'
               alt="logo"
               width={120}
               height={48}
@@ -49,7 +51,7 @@ const Navbar: React.FC = () => {
             {/* Action Buttons */}
             <div className="flex items-center gap-4">
               <Button
-  
+
                 className="px-4 py-1 text-xs font-semibold bg-white text-primary rounded-full border border-black"
               >
                 Find My Trip
@@ -67,7 +69,7 @@ const Navbar: React.FC = () => {
                 }
               />
               <Button
-        
+
                 className="px-4 py-1 text-xs font-semibold bg-white rounded-full border border-black">
                 Help
               </Button>

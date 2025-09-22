@@ -4,20 +4,29 @@ import Image from 'next/image';
 import { FaFacebook, FaLinkedin, FaTwitter, FaYoutube } from 'react-icons/fa';
 import { FaInstagram } from 'react-icons/fa6';
 import SubscribeNewsletters from './subscribeNewsletters/SubscribeNewsletters';
+import logoWhite from '../../../../public/Logowhite.svg'
+
 
 const Footer: React.FC = () => {
   return (
     <footer className="relative text-white  ">
       <div className="mobileFooter-bg bg-primary"></div>
-       
+
       <div className="absolute top-50 left-1/2 -translate-x-1/2 z-10 w-full max-w-7xl px-4  ">
-         <div className="absolute w-full z-20  transform -translate-y-1/2 -top-40">
+        <div className="absolute w-full z-20  transform -translate-y-1/2 -top-40">
           <SubscribeNewsletters />
         </div>
         <div className="pt-20 flex flex-col md:flex-row md:justify-between gap-10">
           {/* Logo and IATA Section */}
           <div className="flex flex-col items-start gap-4">
-            <Image src="/logowhite.svg" alt="JAFOX" width={180} height={140} className="w-40 sm:w-48" />
+            <Image
+              src={logoWhite}
+              alt="JAFOX"
+              width={180}
+              height={140}
+              className="w-40 sm:w-48"
+              placeholder='blur'
+            />
             <Image src="/IATA.svg" alt="IATA" width={85} height={70} />
           </div>
 
