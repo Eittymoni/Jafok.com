@@ -1,11 +1,8 @@
-'use client'
 import React from 'react';
 import { IPromotionalCard } from './PromotionalCardsCarousel.inteface';
-import Slider from "react-slick";
-import "slick-carousel/slick/slick.css";
-import "slick-carousel/slick/slick-theme.css";
 import { promotionalSliderSettings } from '@/utils/sliderSettings/promotional.constant';
 import PromotionalCard from '@/components/Card/PromotionalCard/PromotionalCard';
+import SlickSlider from '@/components/ui/SlickSlider/SlickSlider';
 
 const cards: IPromotionalCard[] = [
   { title: "Amex - 5% Off", image: "/AmexCard.svg" },
@@ -23,9 +20,11 @@ const PromotionalCardsCarousel: React.FC = () => {
   return (
     <div className="container mx-auto px-10 py-10">
 
-      <Slider {...promotionalSliderSettings}>
+      <SlickSlider
+        settings={promotionalSliderSettings}
+      >
 
-        {cards.map((card, idx: any) => (
+        {cards.map((card, idx) => (
 
           <PromotionalCard
             key={idx}
@@ -34,7 +33,7 @@ const PromotionalCardsCarousel: React.FC = () => {
 
         ))}
 
-      </Slider>
+      </SlickSlider>
 
     </div>
   );
