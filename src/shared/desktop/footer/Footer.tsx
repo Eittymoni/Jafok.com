@@ -25,7 +25,6 @@ const Footer: React.FC = () => {
               width={180}
               height={140}
               className="w-40 sm:w-48"
-              placeholder='blur'
             />
             <Image src="/IATA.svg" alt="IATA" width={85} height={70} />
           </div>

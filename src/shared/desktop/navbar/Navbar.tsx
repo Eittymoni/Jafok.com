@@ -19,7 +19,6 @@ const Navbar: React.FC = () => {
           <Link href='/' className="flex items-center flex-shrink-0">
             <Image
               src={logo}
-              placeholder='blur'
               alt="logo"
               width={120}
               height={48}

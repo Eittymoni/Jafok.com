@@ -60,7 +60,6 @@ const TourPackages: React.FC = () => {
         <div className="text-center mb-12">
           <div className="flex flex-col justify-center items-center mb-4">
             <Image
-              placeholder='blur'
               src={ourSvg}
               alt='our'
               height={60}
