@@ -26,7 +26,13 @@ const Footer: React.FC = () => {
               height={140}
               className="w-40 sm:w-48"
             />
-            <Image src="/IATA.svg" alt="IATA" width={85} height={70} />
+            <Image
+              className='ml-6'
+              src="/IATA.svg"
+              alt="IATA"
+              width={85}
+              height={70}
+            />
           </div>
 
           {/* Links Section */}
