@@ -1,1 +1,86 @@
 @import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #ffffff;
+  --font-poppins: 'Poppins', sans-serif;
+  --font-inter: 'Inter', sans-serif;
+  --font-manrope: 'Manrope', sans-serif;
+  --font-montserrat: 'Montserrat', sans-serif;
+  --font-belanosima: 'Belanosima', sans-serif;
+}
+
+body {
+  font-family: var(--font-poppins);
+}
+
+
+@theme {
+  --breakpoint-*: initial;
+  --breakpoint-sm: 480px;
+  --breakpoint-md: 728px;
+  --breakpoint-lg: 984px;
+  --breakpoint-xl: 1200px;
+  --color-primary: #3ABFF0;
+  --color-secondary: #0F1836;
+  --color-gray: #747474;
+  --color-gray-light: #C8C8C8;
+}
+
+.font-montserrat {
+  font-family: var(--font-montserrat);
+}
+
+.font-manrope {
+  font-family: var(--font-manrope);
+}
+
+.font-inter {
+  font-family: var(--font-inter);
+}
+
+.font-belanosima {
+  font-family: var(--font-belanosima);
+}
+
+/* hero section background Image */
+.Hero-bg {
+  background-image: url('/HeroSectionImg.svg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 450px;
+}
+
+/* .popularDestination-bg {
+  background-image: url('/popularDestinationBg.svg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 750px !important;
+  width: 2000px;
+} */
+
+/* explore with Jafok */
+.explore-bg{
+  background-image: url('/exploreBg.svg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 250px;
+
+}
+/* mobile Footer bg */
+
+.mobileFooter-bg {
+  background-image: url('/FooterBg.svg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 220px !important;
+}
+@media (min-width: 768px) {
+  .mobileFooter-bg {
+    height: 700px !important;
+  }
+}
