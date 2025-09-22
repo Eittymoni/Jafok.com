@@ -1,9 +1,7 @@
-
-
 "use client";
 
 import { Swiper, SwiperSlide } from 'swiper/react';
-import { EffectCoverflow, Pagination } from 'swiper/modules';
+import { Autoplay, EffectCoverflow, Pagination } from 'swiper/modules';
 
 // Import Swiper styles
 import 'swiper/css';
@@ -21,6 +19,10 @@ export default function PopularDestinationCarousel() {
                 grabCursor={true}
                 centeredSlides={true}
                 slidesPerView={'auto'}
+                autoplay={{
+                    delay: 2500,
+                    disableOnInteraction: false,
+                }}
                 initialSlide={4}
                 coverflowEffect={{
                     rotate: 50,
@@ -30,35 +32,35 @@ export default function PopularDestinationCarousel() {
                     slideShadows: true,
                 }}
                 pagination={false}
-                modules={[EffectCoverflow, Pagination]}
+                modules={[EffectCoverflow, Pagination, Autoplay]}
                 className="mySwiper"
             >
                 <SwiperSlide>
-                    <Image src="/nature.jpg" alt='Destination' height={400} width={1000}/>
+                    <Image src="/nature.jpg" alt='Destination' height={400} width={1000} />
                 </SwiperSlide>
                 <SwiperSlide>
-      <Image src="/nature-3.jpg" alt='Destination' height={400} width={1000}/>
+                    <Image src="/nature-3.jpg" alt='Destination' height={400} width={1000} />
                 </SwiperSlide>
                 <SwiperSlide>
-                     <Image src="/nature-2.jpg" alt='Destination' height={400} width={1000}/>
+                    <Image src="/nature-2.jpg" alt='Destination' height={400} width={1000} />
                 </SwiperSlide>
                 <SwiperSlide>
-                       <Image src="/nature-4.jpg" alt='Destination' height={400} width={1000}/>
+                    <Image src="/nature-4.jpg" alt='Destination' height={400} width={1000} />
                 </SwiperSlide>
                 <SwiperSlide>
-                   <Image src="/nature-5.jpg" alt='Destination' height={400} width={1000}/>
+                    <Image src="/nature-5.jpg" alt='Destination' height={400} width={1000} />
                 </SwiperSlide>
                 <SwiperSlide>
-                      <Image src="/nature.jpg" alt='Destination' height={400} width={1000}/>
+                    <Image src="/nature.jpg" alt='Destination' height={400} width={1000} />
                 </SwiperSlide>
                 <SwiperSlide>
-                            <Image src="/nature-2.jpg" alt='Destination' height={400} width={1000}/>
+                    <Image src="/nature-2.jpg" alt='Destination' height={400} width={1000} />
                 </SwiperSlide>
                 <SwiperSlide>
-                     <Image src="/nature-4.jpg" alt='Destination' height={400} width={1000}/>
+                    <Image src="/nature-4.jpg" alt='Destination' height={400} width={1000} />
                 </SwiperSlide>
                 <SwiperSlide>
-                   <Image src="/nature-3.jpg" alt='Destination' height={400} width={1000}/>
+                    <Image src="/nature-3.jpg" alt='Destination' height={400} width={1000} />
                 </SwiperSlide>
             </Swiper>
         </>
