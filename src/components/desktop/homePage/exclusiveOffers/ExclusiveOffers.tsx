@@ -66,7 +66,7 @@ const ExclusiveOffers: React.FC = () => {
         {/* Tabs with Arrows */}
         <div className="relative flex items-center justify-center max-w-3xl mx-auto mb-10">
           <div
-            className="flex space-x-5 whitespace-nowrap rounded-full bg-[rgba(0,0,0,0.09)] shadow-inner scroll-smooth
+            className="flex whitespace-nowrap rounded-full bg-[rgba(0,0,0,0.09)] shadow-inner scroll-smooth
               px-5 py-2
               overflow-x-auto sm:overflow-x-auto
               md:overflow-x-visible
@@ -78,8 +78,7 @@ const ExclusiveOffers: React.FC = () => {
               <Button
                 key={tab}
                 onClick={() => setActiveTab(tab)}
-                className={`relative inline-block px-6 py-3 text-sm font-semibold whitespace-nowrap overflow-hidden transition-colors duration-200 
-                  ${idx !== tabs.length - 1 ? "border-r-2" : "border-r-0"}`}
+                className={`relative inline-block px-6 min-w-32 py-3 text-sm font-semibold whitespace-nowrap overflow-hidden transition-colors duration-200 border-l-gray-500 border-l-2 first:border-l-0`}
               >
                 {/* Background layer - only visible when active */}
                 {activeTab === tab && (
@@ -102,7 +101,7 @@ const ExclusiveOffers: React.FC = () => {
 
         {/* Cards Grid */}
         <div className="w-full  mx-auto">
-          <div className="grid grid-cols-1  md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-4 rounded-lg overflow-hidden">
+          <div className="grid grid-cols-1  md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 overflow-hidden">
             {cards.length > 0 ? (
               cards.map((card, idx) => (
                 <ExcluesiveOfferCard
