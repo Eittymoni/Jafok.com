@@ -43,6 +43,36 @@ body {
   font-family: var(--font-belanosima);
 }
 
+
+button.slick-arrow.slick-next::before {
+  content: url('../../public/icons/arrow-right-s-line.png');
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  height: 28px;
+  width: 28px;
+  padding-top: 2px;
+  box-shadow: 0 0 5px #000;
+  opacity: 100;
+}
+
+button.slick-arrow.slick-prev::before {
+  content: url('../../public/icons/arrow-left-s-line.png');
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  height: 28px;
+  width: 28px;
+  padding-top: 2px;
+  box-shadow: 0 0 5px #000;
+  opacity: 100;
+}
+
+
 /* hero section background Image */
 .Hero-bg {
   background-image: url('/HeroSectionImg.svg');
