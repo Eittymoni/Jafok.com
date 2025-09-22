@@ -1,9 +1,9 @@
-export type Resort = {
+export interface ITopHotel {
   id: string;
   name: string;
   image: string;
   address: string;
-  rating: number; 
+  rating: number;
   reviews: number;
   originalPrice: number;
   discountedPrice: number;

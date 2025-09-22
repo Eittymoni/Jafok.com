@@ -1,6 +1,6 @@
-import { Resort } from "./topHotel.type";
+import { ITopHotel } from "./tophotel.interface";
 
-export  const resorts: Resort[] = [
+export  const resorts: ITopHotel[] = [
   {
     id: '1',
     name: 'Modern Resort',
