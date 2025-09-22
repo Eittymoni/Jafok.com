@@ -10,7 +10,6 @@ import {
   ListItemIcon,
   Box,
   Typography,
-  useTheme,
   useMediaQuery,
 } from '@mui/material';
 import { usePathname } from 'next/navigation';
@@ -55,7 +54,6 @@ const menuItems: MenuItem[] = [
 
 const MenuSidebar: React.FC<MenuSidebarProps> = ({ isOpen, onClose }) => {
   const pathname = usePathname();
-  const theme = useTheme();
 const isMdUp = useMediaQuery('(min-width:728px)');
   const anchorSide = isMdUp ? 'right' : 'left';
 

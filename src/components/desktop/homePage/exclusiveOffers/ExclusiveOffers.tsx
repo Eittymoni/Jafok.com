@@ -1,15 +1,15 @@
 "use client";
 
 import Image from "next/image";
-import React, { useState, useRef, useEffect } from "react";
-import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
-import { Card } from "./ExclusivOffer.interface";
+import React, { useState } from "react";
 import Button from "@/components/ui/button/Button";
+import ExcluesiveOfferCard from "@/components/Card/ExcluesiveOfferCard";
+import { IExclusiveOfferCards } from "./ExclusivOffer.interface";
 
 const tabs = ["Flight", "Hotel", "Visa", "Insurance", "Activity"];
 
 
-const flightCards: Card[] = [
+const flightCards: IExclusiveOfferCards[] = [
   { title: "Qatar Air", subtitle: "SUPER DEALS", img: "/flight1.svg" },
   { title: "Qatar Air", subtitle: "SUPER DEALS", img: "/flight2.svg" },
   { title: "Qatar Air", subtitle: "SUPER DEALS", img: "/flight3.svg" },
@@ -17,33 +17,33 @@ const flightCards: Card[] = [
   { title: "Qatar Air", subtitle: "SUPER DEALS", img: "/flight1.svg" },
 ];
 
-const hotelCards: Card[] = [
+const hotelCards: IExclusiveOfferCards[] = [
   { title: "Luxury Resort", subtitle: "TOP DEALS", img: "/Paris.svg" },
   { title: "Comfort Inn", subtitle: "TOP DEALS", img: "/offer.svg" },
   { title: "Budget Hotel", subtitle: "TOP DEALS", img: "/flight4.svg" },
   { title: "Boutique Hotel", subtitle: "TOP DEALS", img: "/flight2.svg" },
 ];
 
-const visaCards: Card[] = [
+const visaCards: IExclusiveOfferCards[] = [
   { title: "Tourist Visa", subtitle: "QUICK PROCESS", img: "/flight4.svg" },
   { title: "Business Visa", subtitle: "QUICK PROCESS", img: "/flight3.svg" },
   { title: "Student Visa", subtitle: "QUICK PROCESS", img: "/flight2.svg" },
 ];
 
-const insuranceCards: Card[] = [
+const insuranceCards: IExclusiveOfferCards[] = [
   { title: "Travel Insurance", subtitle: "BEST RATES", img: "/flight1.svg" },
   { title: "Health Coverage", subtitle: "BEST RATES", img: "/flight4.svg" },
   { title: "Trip Protection", subtitle: "BEST RATES", img: "/flight2.svg" },
 ];
 
-const activityCards: Card[] = [
+const activityCards: IExclusiveOfferCards[] = [
   { title: "City Tours", subtitle: "ADVENTURE", img: "/offer.svg" },
   { title: "Beach Activities", subtitle: "ADVENTURE", img: "/flight4.svg" },
   { title: "Mountain Hiking", subtitle: "ADVENTURE", img: "/flight3.svg" },
   { title: "Cultural Experiences", subtitle: "ADVENTURE", img: "/flight2.svg" },
 ];
 
-const cardDataMap: { [key: string]: Card[] } = {
+const cardDataMap: { [key: string]: IExclusiveOfferCards[] } = {
   Flight: flightCards,
   Hotel: hotelCards,
   Visa: visaCards,
@@ -54,34 +54,6 @@ const cardDataMap: { [key: string]: Card[] } = {
 const ExclusiveOffers: React.FC = () => {
   const [activeTab, setActiveTab] = useState("Flight");
   const cards = cardDataMap[activeTab] || [];
-  const tabsContainerRef = useRef<HTMLDivElement>(null);
-  const [canScrollLeft, setCanScrollLeft] = useState(false);
-  const [canScrollRight, setCanScrollRight] = useState(false);
-
-  const checkScroll = () => {
-    if (!tabsContainerRef.current) return;
-    const { scrollLeft, scrollWidth, clientWidth } = tabsContainerRef.current;
-    setCanScrollLeft(scrollLeft > 0);
-    setCanScrollRight(scrollLeft + clientWidth < scrollWidth - 1);
-  };
-
-  const scrollTabs = (direction: "left" | "right") => {
-    if (!tabsContainerRef.current) return;
-    const scrollAmount = direction === "left" ? -160 : 160;
-    tabsContainerRef.current.scrollBy({ left: scrollAmount, behavior: "smooth" });
-  };
-
-  useEffect(() => {
-    checkScroll();
-    if (!tabsContainerRef.current) return;
-    tabsContainerRef.current.addEventListener("scroll", checkScroll);
-    window.addEventListener("resize", checkScroll);
-    return () => {
-      if (!tabsContainerRef.current) return;
-      tabsContainerRef.current.removeEventListener("scroll", checkScroll);
-      window.removeEventListener("resize", checkScroll);
-    };
-  }, []);
 
   return (
     <div className="w-full  py-10 ">
@@ -93,21 +65,7 @@ const ExclusiveOffers: React.FC = () => {
 
         {/* Tabs with Arrows */}
         <div className="relative flex items-center justify-center max-w-3xl mx-auto mb-10">
-          {/* Left arrow - show only on mobile */}
-          <Button
-            onClick={() => scrollTabs("left")}
-            disabled={!canScrollLeft}
-            aria-label="Scroll tabs left"
-            className={`absolute left-0 z-20 p-3 rounded-full bg-white shadow-md transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-[#3ABFF0] 
-              flex md:hidden
-              ${canScrollLeft ? "text-gray-700 hover:bg-gray-100" : "text-gray-300 cursor-not-allowed"}`}
-          >
-            <FiChevronLeft size={22} />
-          </Button>
-
-          {/* Tabs container */}
           <div
-            ref={tabsContainerRef}
             className="flex space-x-5 whitespace-nowrap rounded-full bg-[rgba(0,0,0,0.09)] shadow-inner scroll-smooth
               px-5 py-2
               overflow-x-auto sm:overflow-x-auto
@@ -121,7 +79,7 @@ const ExclusiveOffers: React.FC = () => {
                 key={tab}
                 onClick={() => setActiveTab(tab)}
                 className={`relative inline-block px-6 py-3 text-sm font-semibold whitespace-nowrap overflow-hidden transition-colors duration-200 
-      ${idx !== tabs.length - 1 ? "border-r-2" : "border-r-0"}`}
+                  ${idx !== tabs.length - 1 ? "border-r-2" : "border-r-0"}`}
               >
                 {/* Background layer - only visible when active */}
                 {activeTab === tab && (
@@ -140,17 +98,6 @@ const ExclusiveOffers: React.FC = () => {
 
           </div>
 
-          {/* Right arrow - show only on mobile */}
-          <Button
-            onClick={() => scrollTabs("right")}
-            disabled={!canScrollRight}
-            aria-label="Scroll tabs right"
-            className={`absolute right-0 z-20 p-3 rounded-full bg-white shadow-md transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-primary 
-              flex md:hidden
-              ${canScrollRight ? "text-gray-700 hover:bg-gray-100" : "text-gray-300 cursor-not-allowed"}`}
-          >
-            <FiChevronRight size={22} />
-          </Button>
         </div>
 
         {/* Cards Grid */}
@@ -158,29 +105,10 @@ const ExclusiveOffers: React.FC = () => {
           <div className="grid grid-cols-1  md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-4 rounded-lg overflow-hidden">
             {cards.length > 0 ? (
               cards.map((card, idx) => (
-                <div
+                <ExcluesiveOfferCard
                   key={idx}
-                  className="relative group h-60 md:h-64 bg-gray-900 rounded-lg overflow-hidden shadow-lg"
-                >
-                  <div className="w-full h-full transform transition-transform duration-300 group-hover:scale-105">
-                    <Image
-                      src={card.img}
-                      alt={card.title}
-                      width={400}
-                      height={300}
-                      className="w-full h-full object-cover opacity-75 group-hover:opacity-50 transition-opacity duration-300"
-                      loading="lazy"
-                    />
-                  </div>
-                  <div className="absolute inset-0 flex flex-col justify-center items-center p-4">
-                    <p className="text-primary text-xs font-semibold uppercase tracking-wide">
-                      {card.subtitle}
-                    </p>
-                    <h3 className="text-white text-lg font-bold mt-1 leading-tight">
-                      {card.title}
-                    </h3>
-                  </div>
-                </div>
+                  card={card}
+                />
 
               ))
             ) : (

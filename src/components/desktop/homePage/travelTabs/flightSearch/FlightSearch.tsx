@@ -1,7 +1,7 @@
 "use client";
 import React, { useState } from "react";
 import { BsArrowLeftRight } from "react-icons/bs";
-import { FaCalendarAlt, FaSearch, FaUser } from "react-icons/fa";
+import { FaCalendarAlt, FaUser } from "react-icons/fa";
 
 interface FlightSearchProps {
   className?: string;

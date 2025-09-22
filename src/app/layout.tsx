@@ -1,14 +1,7 @@
 import type { Metadata } from "next";
-import {Poppins, Inter, Manrope, Montserrat,Belanosima } from "next/font/google";
+import { Poppins } from "next/font/google";
 import "./globals.css";
 
-// Optional fonts for selective use
-
-const belanosima = Belanosima({
-  weight: ["400", "600", "700"],
-  subsets: ["latin"],
-  variable: "--font-belanosima",
-});
 
 const poppins = Poppins({
   weight: ["300", "400", "500", "600", "700"],
@@ -16,24 +9,6 @@ const poppins = Poppins({
   variable: "--font-poppins",
 });
 
-
-const inter = Inter({
-  weight: ["400", "500", "600", "700"],
-  subsets: ["latin"],
-  variable: "--font-inter",
-});
-
-const manrope = Manrope({
-  weight: ["400", "500", "600", "700"],
-  subsets: ["latin"],
-  variable: "--font-manrope",
-});
-
-const montserrat = Montserrat({
-  weight: ["400", "500", "600", "700"],
-  subsets: ["latin"],
-  variable: "--font-montserrat",
-});
 
 export const metadata: Metadata = {
   title: "Jafok",

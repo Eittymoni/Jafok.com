@@ -1,7 +1,6 @@
-"use client";
+'use client'
 import React from 'react';
 import { CardType } from './PromotionalCardsCarousel.inteface';
-import { IoIosArrowBack, IoIosArrowForward } from 'react-icons/io';
 import Slider from "react-slick";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
@@ -16,34 +15,7 @@ const cards: CardType[] = [
   { title: "Amex - 5% Off", image: "/AmexCard.svg" },
 
 ];
-// left button
-function SamplePrevArrow(props: any) {
-  const { style, onClick, currentSlide } = props;
-  return (
-    <div
-      onClick={onClick}
-      className={`p-2 rounded-full bg-white border border-secondary shadow-md hover:shadow-lg transition-shadow absolute -left-10 top-1/2 transform -translate-y-1/2 z-10 ${currentSlide === 0 ? "opacity-30 cursor-not-allowed" : ""
-        }`}
-      style={{ ...style }}
-    >
-      <IoIosArrowBack className="h-5 w-5 text-secondary" />
-    </div>
-  );
-}
-// right button
-function SampleNextArrow(props: any) {
-  const { className, style, onClick, currentSlide, slideCount } = props;
-  return (
-    <div
-      onClick={onClick}
-      className={`p-2 rounded-full bg-white border border-secondary shadow-md hover:shadow-lg transition-shadow absolute -right-10 top-1/2 transform -translate-y-1/2 z-10 ${currentSlide >= slideCount - 1 ? "opacity-30 cursor-not-allowed" : ""
-        }`}
-      style={{ ...style }}
-    >
-      <IoIosArrowForward className="h-5 w-5 text-secondary" />
-    </div>
-  );
-}
+
 
 const PromotionalCardsCarousel: React.FC = () => {
   const settings = {
@@ -52,8 +24,6 @@ const PromotionalCardsCarousel: React.FC = () => {
     speed: 500,
     slidesToShow: 4,
     slidesToScroll: 1,
-    prevArrow: <SamplePrevArrow />,
-    nextArrow: <SampleNextArrow />,
     responsive: [
       { breakpoint: 1024, settings: { slidesToShow: 2 } },
       { breakpoint: 640, settings: { slidesToShow: 1 } },

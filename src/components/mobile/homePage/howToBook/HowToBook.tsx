@@ -1,4 +1,5 @@
 
+import Image from 'next/image';
 import React from 'react';
 import { FaPlay } from 'react-icons/fa';
 
@@ -32,9 +33,11 @@ const HowToBook = () => {
           className="flex items-center gap-1 border border-primary rounded-xl shadow hover:shadow-md transition-all bg-white"
         >
           <div className="relative w-16 h-16 min-w-[64px]">
-            <img
+            <Image
               src={card.imageUrl}
               alt={card.title}
+              height={45}
+              width={45}
               className="w-full h-full rounded-lg object-cover"
             />
             <FaPlay

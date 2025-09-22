@@ -54,8 +54,6 @@ const ExploreCarousel: React.FC = () => {
     }
   };
 
-  const currentSlideData = slides[currentSlide];
-  const prevSlideIndex = currentSlide === 0 ? slides.length - 1 : currentSlide - 1;
   const nextSlideIndex = currentSlide === slides.length - 1 ? 0 : currentSlide + 1;
 
   return (

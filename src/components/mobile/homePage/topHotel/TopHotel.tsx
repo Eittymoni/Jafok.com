@@ -9,35 +9,12 @@ import { IoIosStar } from 'react-icons/io';
 import 'slick-carousel/slick/slick.css';
 import 'slick-carousel/slick/slick-theme.css';
 import Button from '@/components/ui/button/Button';
-import { BiChevronLeft, BiChevronRight } from 'react-icons/bi';
 import { resorts } from './topHotel.data';
+import { Resort } from './topHotel.type';
 
 
 
-
-function Arrow({
-  onClick,
-  dir = 'prev',
-}: {
-  onClick?: React.MouseEventHandler<HTMLButtonElement>;
-  dir?: 'prev' | 'next';
-}) {
-  const Icon = dir === 'prev' ? BiChevronLeft : BiChevronRight;
-  return (
-    <Button
-      aria-label={dir === 'prev' ? 'Previous' : 'Next'}
-      onClick={onClick}
-      className={`absolute top-1/2 -translate-y-1/2 z-20 
-        ${dir === 'prev' ? 'left-1' : 'right-1'}
-        bg-white hover:bg-gray-100 shadow-md rounded-full p-2
-        border border-gray-200`}
-    >
-      <Icon className="h-5 w-5" />
-    </Button>
-  );
-}
-
-const TopHotel:React.FC = () => {
+const TopHotel: React.FC = () => {
   const settings: import('react-slick').Settings = {
     dots: false,
     infinite: true,
@@ -46,10 +23,8 @@ const TopHotel:React.FC = () => {
     slidesToScroll: 1,
     swipeToSlide: true,
     arrows: true,
-    prevArrow: <Arrow dir="prev" />,
-    nextArrow: <Arrow dir="next" />,
     responsive: [
-    
+
       {
         breakpoint: 480,
         settings: {
@@ -79,7 +54,11 @@ const TopHotel:React.FC = () => {
   );
 };
 
-function ResortCard({ resort }: { resort: any }) {
+interface IResort {
+  resort: Resort
+}
+
+const ResortCard: React.FC<IResort> = ({ resort }) => {
   const [isFavorite, setIsFavorite] = useState(resort.isFavorite || false);
 
   return (
@@ -109,9 +88,8 @@ function ResortCard({ resort }: { resort: any }) {
           {Array.from({ length: 5 }).map((_, i) => (
             <span
               key={i}
-              className={`text-yellow-400 ${
-                i < resort.rating ? 'opacity-100' : 'opacity-30'
-              }`}
+              className={`text-yellow-400 ${i < resort.rating ? 'opacity-100' : 'opacity-30'
+                }`}
             >
               <IoIosStar />
             </span>
