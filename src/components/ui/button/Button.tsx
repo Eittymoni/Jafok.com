@@ -1,14 +1,13 @@
-" use client"
 import React from "react";
 import clsx from "clsx";
 
 
- interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
+interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
   bgColor?: string;
   textColor?: string;
   rounded?: string;
   border?: string;
-  icon?: React.ReactNode; 
+  icon?: React.ReactNode;
   children?: React.ReactNode;
   className?: string;
 }
@@ -17,7 +16,7 @@ const Button: React.FC<ButtonProps> = ({
   children,
   icon,
   className,
-  ...rest
+  ...props
 }) => {
   return (
     <button
@@ -25,7 +24,7 @@ const Button: React.FC<ButtonProps> = ({
         "font-medium flex items-center gap-2 transition-all cursor-pointer",
         className
       )}
-      {...rest}
+      {...props}
     >
       {icon && <span className="flex items-center">{icon}</span>}
       {children}

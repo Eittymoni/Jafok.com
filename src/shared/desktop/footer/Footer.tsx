@@ -90,7 +90,7 @@ const Footer: React.FC = () => {
         {/* Bottom Section */}
         <div className="border-t border-gray-700 mt-8 pt-6">
           <div className="flex flex-col md:flex-row justify-between items-center text-sm text-gray-400 gap-4">
-            <span>© 2024 JAFOX. All rights reserved.</span>
+            <span>© {new Date().getFullYear()} JAFOX. All rights reserved.</span>
             <div className="flex space-x-6">
               <a href="#" className="hover:text-blue-400 transition-colors">Terms of Service</a>
               <a href="#" className="hover:text-blue-400 transition-colors">Privacy Policy</a>
