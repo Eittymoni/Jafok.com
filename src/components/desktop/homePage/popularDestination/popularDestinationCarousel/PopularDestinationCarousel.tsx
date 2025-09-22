@@ -34,31 +34,31 @@ export default function PopularDestinationCarousel() {
                 className="mySwiper"
             >
                 <SwiperSlide>
-                    <Image src="/nature.jpg" alt='Destination' height={300} width={1000}/>
+                    <Image src="/nature.jpg" alt='Destination' height={400} width={1000}/>
                 </SwiperSlide>
                 <SwiperSlide>
-      <Image src="/nature-3.jpg" alt='Destination' height={300} width={1000}/>
+      <Image src="/nature-3.jpg" alt='Destination' height={400} width={1000}/>
                 </SwiperSlide>
                 <SwiperSlide>
-                     <Image src="/nature-2.jpg" alt='Destination' height={300} width={1000}/>
+                     <Image src="/nature-2.jpg" alt='Destination' height={400} width={1000}/>
                 </SwiperSlide>
                 <SwiperSlide>
-                       <Image src="/nature-4.jpg" alt='Destination' height={300} width={1000}/>
+                       <Image src="/nature-4.jpg" alt='Destination' height={400} width={1000}/>
                 </SwiperSlide>
                 <SwiperSlide>
-                   <Image src="/nature-5.jpg" alt='Destination' height={300} width={1000}/>
+                   <Image src="/nature-5.jpg" alt='Destination' height={400} width={1000}/>
                 </SwiperSlide>
                 <SwiperSlide>
-                      <Image src="/nature.jpg" alt='Destination' height={300} width={1000}/>
+                      <Image src="/nature.jpg" alt='Destination' height={400} width={1000}/>
                 </SwiperSlide>
                 <SwiperSlide>
-                            <Image src="/nature-2.jpg" alt='Destination' height={300} width={1000}/>
+                            <Image src="/nature-2.jpg" alt='Destination' height={400} width={1000}/>
                 </SwiperSlide>
                 <SwiperSlide>
-                     <Image src="/nature-4.jpg" alt='Destination' height={300} width={1000}/>
+                     <Image src="/nature-4.jpg" alt='Destination' height={400} width={1000}/>
                 </SwiperSlide>
                 <SwiperSlide>
-                   <Image src="/nature-3.jpg" alt='Destination' height={300} width={1000}/>
+                   <Image src="/nature-3.jpg" alt='Destination' height={400} width={1000}/>
                 </SwiperSlide>
             </Swiper>
         </>
