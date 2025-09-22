@@ -102,12 +102,19 @@ button.slick-arrow.slick-prev::before {
 }
 /* mobile Footer bg */
 
-.mobileFooter-bg {
+/* .mobileFooter-bg {
   background-image: url('/FooterBg.svg');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
   height: 220px !important;
+} */
+.mobileFooter-bg {
+    background-image: url("/FooterBg.svg");
+    /* background-position: center; */
+    background-repeat: no-repeat;
+    height: 220px !important;
+    background-size: 100%;
 }
 @media (min-width: 768px) {
   .mobileFooter-bg {
