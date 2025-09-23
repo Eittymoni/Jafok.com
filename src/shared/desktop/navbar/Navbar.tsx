@@ -69,25 +69,21 @@ const Navbar: React.FC = () => {
                 }
               />
               <Button
-
                 className="px-4 py-1 text-xs font-light bg-white rounded-full border border-gray-400">
                 Help
               </Button>
 
 
               {/* VIP Button */}
-              <Button
-                className="px-3 py-1 flex items-center gap-2 rounded-full border border-gray-400"
-              >
+              <Button className="pr-2 flex items-center gap-2 rounded-full border border-gray-400">
                 {/* Left label */}
-                <div className="bg-black text-white px-2 py-1 rounded-full text-xs font-bold">
+                <div className="bg-black text-white px-3 py-1 rounded-full text-xs font-bold">
                   VIP
                 </div>
 
                 {/* Right texts */}
                 <div className="text-xs leading-tight text-left">
-                  <div className="text-[#3ABFF0]">Sign In</div>
-                  <div className="text-secondary font-semibold">Join VIP</div>
+                  <div className="text-primary">Join VIP</div>
                 </div>
               </Button>
             </div>

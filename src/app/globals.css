@@ -75,7 +75,7 @@ button.slick-arrow.slick-prev::before {
 
 /* hero section background Image */
 .Hero-bg {
-  background-image: url('/HeroSectionImg.svg');
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('/HeroSectionImg.svg');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -92,7 +92,7 @@ button.slick-arrow.slick-prev::before {
 }
 
 /* explore with Jafok */
-.explore-bg{
+.explore-bg {
   background-image: url('/exploreBg.svg');
   background-size: cover;
   background-position: center;
@@ -100,6 +100,7 @@ button.slick-arrow.slick-prev::before {
   height: 250px;
 
 }
+
 /* mobile Footer bg */
 
 /* .mobileFooter-bg {
@@ -110,12 +111,13 @@ button.slick-arrow.slick-prev::before {
   height: 220px !important;
 } */
 .mobileFooter-bg {
-    background-image: url("/FooterBg.svg");
-    /* background-position: center; */
-    background-repeat: no-repeat;
-    height: 220px !important;
-    background-size: 100%;
+  background-image: url("/FooterBg.svg");
+  /* background-position: center; */
+  background-repeat: no-repeat;
+  height: 220px !important;
+  background-size: 100%;
 }
+
 @media (min-width: 768px) {
   .mobileFooter-bg {
     height: 700px !important;

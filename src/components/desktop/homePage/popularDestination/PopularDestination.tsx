@@ -10,9 +10,10 @@ const PopularDestination: React.FC = () => {
         <Image
           src="/PopularDestination.svg"
           alt="Popular Destination"
+          draggable={false}
           width={600}
           height={95}
-          className=" w-60  md:w-[600px] md:h-[95px] h-[45px]"
+          className="w-60 md:w-[600px] md:h-[95px] h-[45px]"
         />
 
       </div>

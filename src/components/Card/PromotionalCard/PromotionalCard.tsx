@@ -9,7 +9,7 @@ interface IPromotional {
 const PromotionalCard: React.FC<IPromotional> = ({ card }) => {
     return (
         <div className="px-2" key={card.title}>
-            <div className="group relative rounded-md overflow-hidden text-white h-32 transform transition-transform duration-300">
+            <div className="group relative rounded-md overflow-hidden text-white h-40 transform transition-transform duration-300">
                 <Image
                     src={card.image}
                     alt={card.title}

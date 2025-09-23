@@ -63,6 +63,7 @@ const TourPackages: React.FC = () => {
             <Image
               src={ourSvg}
               alt='our'
+              draggable={false}
               height={60}
               width={110}
             />

@@ -60,7 +60,13 @@ const ExclusiveOffers: React.FC = () => {
       <div className="container mx-auto px-4">
         {/* Header */}
         <div className="flex justify-center mb-10">
-          <Image src="/ExclusiveOffer.svg" alt="Exclusive Offers" width={450} height={96} />
+          <Image
+            src="/ExclusiveOffer.svg"
+            alt="Exclusive Offers"
+            draggable={false}
+            width={450}
+            height={96}
+          />
         </div>
 
         {/* Tabs with Arrows */}
