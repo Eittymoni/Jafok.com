@@ -9,7 +9,7 @@ interface TourPackageCardInterface {
 
 const TourPackageCard: React.FC<TourPackageCardInterface> = ({ data }) => {
     return (
-        <div className="bg-white rounded-md shadow overflow-hidden transform hover:scale-105 transition-transform duration-300 cursor-pointer">
+        <div className="bg-white rounded-md shadow overflow-hidden transform transition-transform duration-300 cursor-pointer">
 
             <div className="relative h-64 w-full">
                 <Image

@@ -11,7 +11,7 @@ interface SlickInterface {
 
 const SlickSlider: React.FC<SlickInterface> = ({ children, settings }) => {
     return (
-        <Slider {...settings}>
+        <Slider arrows={false} {...settings}>
             {children}
         </Slider>
     );

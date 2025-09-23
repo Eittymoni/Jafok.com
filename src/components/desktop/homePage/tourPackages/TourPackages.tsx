@@ -3,10 +3,19 @@ import Image from 'next/image';
 import ourSvg from '../../../../../public/Our.svg'
 import { ITourPackage } from './tourepackage.interface';
 import TourPackageCard from '@/components/Card/TourPackageCard/TourPackageCard';
+import SlickSlider from '@/components/ui/SlickSlider/SlickSlider';
+import { tourPackageSliderSettings } from '@/utils/sliderSettings/tourpackage.constant';
 
 
 const TourPackages: React.FC = () => {
   const tourPackages: ITourPackage[] = [
+    {
+      id: 0,
+      name: 'Singapore',
+      image: '/nature-3.jpg',
+      rating: 4,
+      reviewCount: 2540
+    },
     {
       id: 1,
       name: 'Paris',
@@ -34,7 +43,14 @@ const TourPackages: React.FC = () => {
       image: '/nature-4.jpg',
       rating: 5,
       reviewCount: 2540
-    }
+    },
+    {
+      id: 5,
+      name: 'Singapore',
+      image: '/nature-3.jpg',
+      rating: 4,
+      reviewCount: 2540
+    },
   ];
 
 
@@ -60,17 +76,17 @@ const TourPackages: React.FC = () => {
           </p>
         </div>
 
-        {/* Tour Packages Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-4 py-5">
+        <SlickSlider settings={tourPackageSliderSettings}>
           {
             tourPackages.map((pkg) => (
-              <TourPackageCard
-                key={pkg.id}
-                data={pkg}
-              />
+              <div key={pkg.id} className='px-2'>
+                <TourPackageCard
+                  data={pkg}
+                />
+              </div>
             ))
           }
-        </div>
+        </SlickSlider>
       </div>
     </div>
   );

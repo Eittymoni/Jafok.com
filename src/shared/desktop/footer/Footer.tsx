@@ -48,9 +48,9 @@ const Footer: React.FC = () => {
               </ul>
             </div>
 
-            {/* Products Column */}
+            {/* Service Column */}
             <div className="w-full md:w-1/3">
-              <h3 className="text-lg font-medium mb-4">Products</h3>
+              <h3 className="text-lg font-medium mb-4">Services</h3>
               <ul className="space-y-2 text-sm font-light">
                 <li><a href="#" className="hover:text-blue-400 transition-colors">Flight</a></li>
                 <li><a href="#" className="hover:text-blue-400 transition-colors">Hotel</a></li>

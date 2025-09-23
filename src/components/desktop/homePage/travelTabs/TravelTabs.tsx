@@ -9,7 +9,7 @@ const tabs = [
     { label: "Hotel", icon: <RiHotelBedFill className="h-5 w-5 text-primary" /> },
     { label: "Visa", icon: <FaPassport className="h-5 w-5 text-primary" /> },
     { label: "Insurance", icon: <MdHealthAndSafety className="h-5 w-5 text-primary" /> },
-    { label: "Activity", icon: <MdOutlineNordicWalking className="h-5 w-5 text-primary" /> },
+    { label: "Tour & Activity", icon: <MdOutlineNordicWalking className="h-5 w-5 text-primary" /> },
 ];
 
 const TravelTabs: React.FC = () => {

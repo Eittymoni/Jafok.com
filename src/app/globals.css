@@ -44,7 +44,7 @@ body {
 }
 
 
-button.slick-arrow.slick-next::before {
+/* button.slick-arrow.slick-next::before {
   content: url('../../public/icons/arrow-right-s-line.png');
   background-color: white;
   display: flex;
@@ -70,7 +70,7 @@ button.slick-arrow.slick-prev::before {
   padding-top: 2px;
   box-shadow: 0 0 5px #000;
   opacity: 100;
-}
+} */
 
 
 /* hero section background Image */
