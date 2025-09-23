@@ -114,3 +114,13 @@ button.slick-arrow.slick-prev::before {
     height: 700px !important;
   }
 }
+
+/* about-us page HeroSection bg */
+.aboutHero-bg{
+  background-image: url('/aboutUs.svg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 450px;
+
+}
