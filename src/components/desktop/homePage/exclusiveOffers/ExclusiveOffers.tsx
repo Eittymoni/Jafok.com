@@ -80,7 +80,7 @@ const ExclusiveOffers: React.FC = () => {
             "
 
           >
-            {tabs.map((tab, idx) => (
+            {tabs.map((tab) => (
               <Button
                 key={tab}
                 onClick={() => setActiveTab(tab)}

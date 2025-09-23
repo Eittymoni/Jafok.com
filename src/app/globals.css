@@ -1,19 +1,5 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #ffffff;
-  --font-poppins: 'Poppins', sans-serif;
-  --font-inter: 'Inter', sans-serif;
-  --font-manrope: 'Manrope', sans-serif;
-  --font-montserrat: 'Montserrat', sans-serif;
-  --font-belanosima: 'Belanosima', sans-serif;
-}
-
-body {
-  font-family: var(--font-poppins);
-}
-
 
 @theme {
   --breakpoint-*: initial;
@@ -27,21 +13,6 @@ body {
   --color-gray-light: #C8C8C8;
 }
 
-.font-montserrat {
-  font-family: var(--font-montserrat);
-}
-
-.font-manrope {
-  font-family: var(--font-manrope);
-}
-
-.font-inter {
-  font-family: var(--font-inter);
-}
-
-.font-belanosima {
-  font-family: var(--font-belanosima);
-}
 
 
 /* button.slick-arrow.slick-next::before {
@@ -103,13 +74,6 @@ button.slick-arrow.slick-prev::before {
 
 /* mobile Footer bg */
 
-/* .mobileFooter-bg {
-  background-image: url('/FooterBg.svg');
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  height: 220px !important;
-} */
 .mobileFooter-bg {
   background-image: url("/FooterBg.svg");
   /* background-position: center; */
@@ -120,6 +84,6 @@ button.slick-arrow.slick-prev::before {
 
 @media (min-width: 768px) {
   .mobileFooter-bg {
-    height: 700px !important;
+    height: 660px !important;
   }
 }

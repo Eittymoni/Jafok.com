@@ -9,29 +9,30 @@ import logoWhite from '../../../../public/Logowhite.svg'
 
 const Footer: React.FC = () => {
   return (
-    <footer className="relative text-white  ">
+    <footer className="relative">
       <div className="mobileFooter-bg bg-primary"></div>
 
-      <div className="absolute top-50 left-1/2 -translate-x-1/2 z-10 w-full max-w-7xl px-4  ">
+      <div className="absolute top-72 left-1/2 -translate-x-1/2 z-10 w-full max-w-7xl px-4  ">
         <div className="absolute w-full z-20  transform -translate-y-1/2 -top-40">
           <SubscribeNewsletters />
         </div>
-        <div className="pt-20 flex flex-col md:flex-row md:justify-between gap-10">
+        <div className="pt-5 flex flex-col md:flex-row md:justify-between gap-10 text-white">
           {/* Logo and IATA Section */}
           <div className="flex flex-col items-start gap-4">
             <Image
               src={logoWhite}
-              alt="JAFOX"
-              width={180}
+              alt="JAFOK"
+              draggable={false}
+              width={140}
               height={140}
-              className="w-40 sm:w-48"
+              className="h-10 mt-2.5"
             />
             <Image
-              className='ml-6'
               src="/IATA.svg"
               alt="IATA"
-              width={85}
-              height={70}
+              draggable={false}
+              width={60}
+              height={50}
             />
           </div>
 
@@ -104,7 +105,7 @@ const Footer: React.FC = () => {
         {/* Bottom Section */}
         <div className="border-t border-gray-700 mt-8 pt-6">
           <div className="flex flex-col md:flex-row justify-between items-center text-sm text-gray-400 gap-4">
-            <span>© {new Date().getFullYear()} JAFOX. All rights reserved.</span>
+            <span>© {new Date().getFullYear()} <span className='text-primary'>JAFOK</span>. All rights reserved.</span>
             <div className="flex space-x-6">
               <a href="#" className="hover:text-blue-400 transition-colors">Terms of Service</a>
               <a href="#" className="hover:text-blue-400 transition-colors">Privacy Policy</a>
