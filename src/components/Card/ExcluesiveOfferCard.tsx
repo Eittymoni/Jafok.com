@@ -4,20 +4,19 @@ import { IExclusiveOffer } from './exclusiveOffer.interface';
 
 const ExcluesiveOfferCard: React.FC<IExclusiveOffer> = ({ card }) => {
     return (
-        <div
-            className="relative group h-60 md:h-64 bg-gray-900 rounded-lg overflow-hidden shadow-lg"
-        >
-            <div className="w-full h-full transform transition-transform duration-300 group-hover:scale-105">
-                <Image
-                    src={card.img}
-                    alt={card.title}
-                    width={400}
-                    height={300}
-                    className="w-full h-full object-cover opacity-75 group-hover:opacity-50 transition-opacity duration-300"
-                    loading="lazy"
-                />
-            </div>
-            <div className="absolute inset-0 flex flex-col justify-center items-center p-4">
+        <div className="relative group h-60 md:h-64 overflow-hidden">
+            <Image
+                src={card.img}
+                alt={card.title}
+                width={400}
+                height={300}
+                className="w-full h-full object-cover filter grayscale group-hover:grayscale-0 transition duration-500"
+                loading="lazy"
+            />
+
+            <div className="absolute inset-0 bg-black/50 group-hover:bg-black/40 transition duration-500"></div>
+
+            <div className="absolute inset-0 flex flex-col justify-center items-center p-4 text-center transform transition duration-500 group-hover:-translate-y-4">
                 <p className="text-primary text-xs font-semibold uppercase tracking-wide">
                     {card.subtitle}
                 </p>

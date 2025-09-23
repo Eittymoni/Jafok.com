@@ -12,17 +12,18 @@ const Navbar: React.FC = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   return (
     <header className="bg-white">
-      <nav className="container mx-auto px-4">
+      <nav className="container mx-auto">
         <div className="flex justify-between items-center h-16">
 
           {/* Logo */}
-          <Link href='/' className="flex items-center flex-shrink-0">
+          <Link href='/' className="w-32">
             <Image
               src={logo}
+              draggable={false}
               alt="logo"
-              width={120}
-              height={48}
-              className=" cursor-pointer"
+              width={0}
+              height={0}
+              className="h-8 cursor-pointer"
             />
           </Link>
 
@@ -30,7 +31,7 @@ const Navbar: React.FC = () => {
           <div className="flex items-center gap-6">
 
             {/* Store Icons */}
-            <div className=" flex items-center space-x-3">
+            {/* <div className=" flex items-center space-x-3">
               <Image
                 src={"/appstore.svg"}
                 alt="App Store"
@@ -45,19 +46,19 @@ const Navbar: React.FC = () => {
                 height={25}
                 className="h-6 w-auto"
               />
-            </div>
+            </div> */}
 
             {/* Action Buttons */}
             <div className="flex items-center gap-4">
               <Button
 
-                className="px-4 py-1 text-xs font-semibold bg-white text-primary rounded-full border border-black"
+                className="px-4 py-1 text-xs font-light bg-white text-primary rounded-full border border-gray-400"
               >
                 Find My Trip
               </Button>
 
               <Button
-                className="px-2 py-1 bg-white  rounded-full border border-black "
+                className="px-2 py-1 bg-white  rounded-full border border-gray-400 "
                 icon={
                   <Image
                     src="/usFlag.svg"
@@ -68,25 +69,21 @@ const Navbar: React.FC = () => {
                 }
               />
               <Button
-
-                className="px-4 py-1 text-xs font-semibold bg-white rounded-full border border-black">
+                className="px-4 py-1 text-xs font-light bg-white rounded-full border border-gray-400">
                 Help
               </Button>
 
 
               {/* VIP Button */}
-              <Button
-                className="px-3 py-1 flex items-center gap-2 rounded-full border border-black"
-              >
+              <Button className="pr-2 flex items-center gap-2 rounded-full border border-gray-400">
                 {/* Left label */}
-                <div className="bg-black text-white px-2 py-1 rounded-full text-xs font-bold">
+                <div className="bg-black text-white px-3 py-1 rounded-full text-xs font-bold">
                   VIP
                 </div>
 
                 {/* Right texts */}
                 <div className="text-xs leading-tight text-left">
-                  <div className="text-[#3ABFF0]">Sign In</div>
-                  <div className="text-secondary font-semibold">Join VIP</div>
+                  <div className="text-primary">Join VIP</div>
                 </div>
               </Button>
             </div>

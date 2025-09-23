@@ -18,7 +18,7 @@ const cards: IPromotionalCard[] = [
 const PromotionalCardsCarousel: React.FC = () => {
 
   return (
-    <div className="container mx-auto px-10 py-10">
+    <div className="container mx-auto py-10 mt-16">
 
       <SlickSlider
         settings={promotionalSliderSettings}
