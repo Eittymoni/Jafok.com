@@ -20,8 +20,8 @@ const Navbar: React.FC = () => {
             <Image
               src={logo}
               alt="logo"
-              width={120}
-              height={48}
+              width={200}
+              height={50}
               className=" cursor-pointer"
             />
           </Link>
