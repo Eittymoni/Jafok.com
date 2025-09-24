@@ -31,19 +31,19 @@ const Navbar: React.FC<NavbarInterface> = ({ collapsed, toggleCollapsed }) => {
           </Link>
 
           {/* Menu Buttons  */}
-          <div className="flex items-center gap-6">
+          <div className="flex items-center gap-4">
 
             {/* Action Buttons */}
             <div className="flex items-center gap-4">
               <Button
 
-                className="px-4 py-1 text-xs font-light bg-white text-primary rounded-full border border-gray-400"
+                className="px-4 py-1.5 text-xs font-light bg-white text-primary rounded-full border border-gray-400"
               >
                 Find My Trip
               </Button>
 
               <Button
-                className="px-2 py-1 bg-white  rounded-full border border-gray-400 "
+                className="px-2 py-1.5 bg-white  rounded-full border border-gray-400 "
                 icon={
                   <Image
                     src="/usFlag.svg"
@@ -54,13 +54,13 @@ const Navbar: React.FC<NavbarInterface> = ({ collapsed, toggleCollapsed }) => {
                 }
               />
               <Button
-                className="px-4 py-1 text-xs font-light bg-white rounded-full border border-gray-400">
+                className="px-4 py-1.5 text-xs font-light bg-white rounded-full border border-gray-400">
                 Help
               </Button>
 
 
               {/* VIP Button */}
-              <Button className="pr-2 flex items-center gap-2 rounded-full border border-gray-400">
+              <Button className="p-0.5 pr-2 flex items-center gap-2 rounded-full border border-gray-400">
                 {/* Left label */}
                 <div className="bg-black text-white px-3 py-1 rounded-full text-xs font-bold">
                   VIP
