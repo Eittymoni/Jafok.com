@@ -3,7 +3,7 @@ import React from 'react'
 
 const HeroSection: React.FC = () => {
   return (
-    <div className='Hero-bg py-10 bg-primary/16 rounded-lg mx-10 mt-5'>
+    <div className='Hero-bg py-10 bg-primary/16 rounded-3xl mx-10 mt-5'>
       <div className="container mx-auto ">
         <div className="py-20 flex flex-col justify-center items-center font-semibold space-y-4">
           <h1 className="text-6xl text-white">
