@@ -15,8 +15,7 @@ const HowWeDo: React.FC = () => {
                         alt="How We Do"
                         width={550}
                         height={530}
-                        className="relative w-[350px] h-[300px] md:w-[450px] md:h-[480px] lg:w-[550px] lg:h-[530px] lg:absolute lg:-left-52 lg:top-1/2 lg:-translate-y-1/2"
-                    />
+                      className=' relative w-[350px] h-[300px] md:[450px] md:[480px] lg:w-[550px] lg:h-[530px] lg:absolute lg:-right-52 lg:top-1/2 lg:-translate-y-1/2'/>
 
                     <div className="lg:absolute top-1/2 -translate-y-1/2 right-1 mt-40 md:mt-0">
                         <div className="max-w-md mx-auto px-2">
