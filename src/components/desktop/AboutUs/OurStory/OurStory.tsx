@@ -7,7 +7,7 @@ const OurStory: React.FC = () => {
         <div className='py-10 container mx-auto'>
             <div className="lg:max-w-5xl w-full mx-auto  gap-4 md:py-10 py-0 ">
 
-                <div className="lg:ml-50 md:ml-0 ourStory-bg  relative px-4 md:flex md:flex-col md:justify-between md:items-center">
+                <div className="lg:ml-50 md:ml-0 ourStory-bg  relative px-4 md:flex md:flex-col md:justify-between md:items-center max-[730px]:bg-none">
                     <Image src="/ourStory.svg"
                         alt='Our Story'
                         width={550}

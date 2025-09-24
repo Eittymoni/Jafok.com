@@ -108,6 +108,11 @@ button.slick-arrow.slick-prev::before {
   height: 682px;
   background-size: 100%;
 }
+@media (max-width: 730px) {
+  .howWeDo-bg {
+    background: none !important;
+  }
+}
 /* about-us Our Story section bg */
 
 .ourStory-bg{
@@ -117,4 +122,26 @@ button.slick-arrow.slick-prev::before {
   background-repeat: no-repeat;
   height: 682px;
   background-size: 100%;
+}
+@media (max-width: 730px) {
+.ourStory-bg {
+    background: none !important;
+        height: 500px;
+  }
+}
+/* about-us Our vision section bg */
+
+.ourVision-bg{
+  background-image: url('/ourVisionBg.svg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 682px;
+  background-size: 100%;
+}
+@media (max-width: 730px) {
+  .ourVision-bg {
+    background: none !important;
+     height: 500px;
+  }
 }

@@ -5,6 +5,8 @@ import WhoWeAre from './WhoWeAre/WhoWeAre'
 import WhereWeAre from './WhereWeAre/WhereWeAre'
 import HowWeDo from './HowWeDo/HowWeDo'
 import OurStory from './OurStory/OurStory'
+import OurVision from './OurVision/OurVision'
+
 
 
 
@@ -16,7 +18,9 @@ const AboutUs:React.FC = () => {
 <WhoWeAre/>
 <WhereWeAre/>
 <HowWeDo/>
+<OurVision/>
 <OurStory/>
+
 
  </div>
   )
