@@ -15,7 +15,7 @@ const tabs = [
 const TravelTabs: React.FC = () => {
     const [activeTab, setActiveTab] = useState<string | null>('Flight');
     return (
-        <div className='-mt-12 container mx-auto'>
+        <div className='-mt-12 container mx-auto z-10 relative'>
             <div className="bg-secondary p-6 md:w-3xl w-2xl  mx-auto rounded-t-3xl flex  justify-around items-center gap-2 md:gap-5 shadow-lg">
                 {tabs.map((tab) => {
                     const isActive = activeTab === tab.label;
