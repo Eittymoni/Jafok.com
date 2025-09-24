@@ -15,7 +15,7 @@ const HeroSection: React.FC = () => {
     // </div>
 
     <div className='mx-10 mt-5'>
-      <div className="relative w-full h-[500px] rounded-3xl overflow-hidden">
+      <div className="relative w-full h-[350px] rounded-3xl overflow-hidden">
         <video
           autoPlay
           loop
