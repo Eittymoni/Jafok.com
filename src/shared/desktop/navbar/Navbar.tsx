@@ -2,17 +2,20 @@
 
 import Image from 'next/image';
 import Link from 'next/link';
-import React, { useState } from 'react';
-import { HiMenuAlt3 } from 'react-icons/hi';
-import MenuSidebar from './menuSidebar/MenuSidebar';
+import React from 'react';
 import Button from '@/components/ui/button/Button';
 import logo from '../../../../public/Logo.svg'
+import { HiMiniBars3 } from 'react-icons/hi2';
 
-const Navbar: React.FC = () => {
-  const [isMenuOpen, setIsMenuOpen] = useState(false);
+interface NavbarInterface {
+  collapsed: boolean;
+  toggleCollapsed: () => void;
+}
+
+const Navbar: React.FC<NavbarInterface> = ({ collapsed, toggleCollapsed }) => {
   return (
-    <header className="bg-white">
-      <nav className="container mx-auto">
+    <header className="bg-white ml-10 mr-4">
+      <nav className="">
         <div className="flex justify-between items-center h-16">
 
           {/* Logo */}
@@ -29,24 +32,6 @@ const Navbar: React.FC = () => {
 
           {/* Menu Buttons  */}
           <div className="flex items-center gap-6">
-
-            {/* Store Icons */}
-            {/* <div className=" flex items-center space-x-3">
-              <Image
-                src={"/appstore.svg"}
-                alt="App Store"
-                width={80}
-                height={25}
-                className="h-6 w-auto"
-              />
-              <Image
-                src={"/playstore.svg"}
-                alt="Play Store"
-                width={80}
-                height={25}
-                className="h-6 w-auto"
-              />
-            </div> */}
 
             {/* Action Buttons */}
             <div className="flex items-center gap-4">
@@ -91,15 +76,13 @@ const Navbar: React.FC = () => {
             {/* MenuSidebar  */}
             <Button
               className='p-2 rounded-md hover:bg-gray-100'>
-              <HiMenuAlt3 className="h-6 w-6 text-gray-700"
-                onClick={() => setIsMenuOpen(true)}
+              <HiMiniBars3 className="h-6 w-6 text-gray-700"
+                onClick={toggleCollapsed}
               />
             </Button>
 
           </div>
         </div>
-        {/* Sidebar */}
-        <MenuSidebar isOpen={isMenuOpen} onClose={() => setIsMenuOpen(false)} />
       </nav>
     </header>
   );

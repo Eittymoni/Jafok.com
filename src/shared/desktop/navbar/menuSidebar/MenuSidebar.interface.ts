@@ -1,7 +1,8 @@
 
 export interface MenuSidebarProps {
-  isOpen: boolean;
-  onClose: () => void;
+  isOpen?: boolean;
+  onClose?: () => void;
+  collapsed?: boolean;
 }
 
 
