@@ -3,19 +3,20 @@ import React from 'react'
 import HeroSection from './HeroSection/AboutHeroSection'
 import WhoWeAre from './WhoWeAre/WhoWeAre'
 import WhereWeAre from './WhereWeAre/WhereWeAre'
+import HowWeDo from './HowWeDo/HowWeDo'
 
 
 
 const AboutUs:React.FC = () => {
   return (
-    <div>
+   <div>
 <Navbar/>
 <HeroSection/>
 <WhoWeAre/>
 <WhereWeAre/>
+<HowWeDo/>
 
-
-    </div>
+ </div>
   )
 }
 

@@ -97,3 +97,14 @@ button.slick-arrow.slick-prev::before {
   height: 450px;
 
 }
+
+/* about-us How We Do section bg */
+
+.howWeDo-bg{
+  background-image: url('/howWeDoBg.svg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 682px;
+  background-size: 100%;
+}
