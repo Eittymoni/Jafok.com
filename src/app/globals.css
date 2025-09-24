@@ -108,3 +108,13 @@ button.slick-arrow.slick-prev::before {
   height: 682px;
   background-size: 100%;
 }
+/* about-us Our Story section bg */
+
+.ourStory-bg{
+  background-image: url('/ourStoryBg.svg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 682px;
+  background-size: 100%;
+}
