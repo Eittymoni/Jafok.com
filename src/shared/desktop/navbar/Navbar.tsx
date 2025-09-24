@@ -2,17 +2,20 @@
 
 import Image from 'next/image';
 import Link from 'next/link';
-import React, { useState } from 'react';
-import { HiMenuAlt3 } from 'react-icons/hi';
-import MenuSidebar from './menuSidebar/MenuSidebar';
+import React from 'react';
 import Button from '@/components/ui/button/Button';
 import logo from '../../../../public/Logo.svg'
+import { HiMiniBars3 } from 'react-icons/hi2';
 
-const Navbar: React.FC = () => {
-  const [isMenuOpen, setIsMenuOpen] = useState(false);
+interface NavbarInterface {
+  collapsed: boolean;
+  toggleCollapsed: () => void;
+}
+
+const Navbar: React.FC<NavbarInterface> = ({ collapsed, toggleCollapsed }) => {
   return (
-    <header className="bg-white">
-      <nav className="container mx-auto">
+    <header className="bg-white ml-10 mr-4">
+      <nav className="">
         <div className="flex justify-between items-center h-16">
 
           {/* Logo */}
@@ -28,37 +31,19 @@ const Navbar: React.FC = () => {
           </Link>
 
           {/* Menu Buttons  */}
-          <div className="flex items-center gap-6">
-
-            {/* Store Icons */}
-            {/* <div className=" flex items-center space-x-3">
-              <Image
-                src={"/appstore.svg"}
-                alt="App Store"
-                width={80}
-                height={25}
-                className="h-6 w-auto"
-              />
-              <Image
-                src={"/playstore.svg"}
-                alt="Play Store"
-                width={80}
-                height={25}
-                className="h-6 w-auto"
-              />
-            </div> */}
+          <div className="flex items-center gap-4">
 
             {/* Action Buttons */}
             <div className="flex items-center gap-4">
               <Button
 
-                className="px-4 py-1 text-xs font-light bg-white text-primary rounded-full border border-gray-400"
+                className="px-4 py-1.5 text-xs font-light bg-white text-primary rounded-full border border-gray-400"
               >
                 Find My Trip
               </Button>
 
               <Button
-                className="px-2 py-1 bg-white  rounded-full border border-gray-400 "
+                className="px-2 py-1.5 bg-white  rounded-full border border-gray-400 "
                 icon={
                   <Image
                     src="/usFlag.svg"
@@ -69,13 +54,13 @@ const Navbar: React.FC = () => {
                 }
               />
               <Button
-                className="px-4 py-1 text-xs font-light bg-white rounded-full border border-gray-400">
+                className="px-4 py-1.5 text-xs font-light bg-white rounded-full border border-gray-400">
                 Help
               </Button>
 
 
               {/* VIP Button */}
-              <Button className="pr-2 flex items-center gap-2 rounded-full border border-gray-400">
+              <Button className="p-0.5 pr-2 flex items-center gap-2 rounded-full border border-gray-400">
                 {/* Left label */}
                 <div className="bg-black text-white px-3 py-1 rounded-full text-xs font-bold">
                   VIP
@@ -91,15 +76,13 @@ const Navbar: React.FC = () => {
             {/* MenuSidebar  */}
             <Button
               className='p-2 rounded-md hover:bg-gray-100'>
-              <HiMenuAlt3 className="h-6 w-6 text-gray-700"
-                onClick={() => setIsMenuOpen(true)}
+              <HiMiniBars3 className="h-6 w-6 text-gray-700"
+                onClick={toggleCollapsed}
               />
             </Button>
 
           </div>
         </div>
-        {/* Sidebar */}
-        <MenuSidebar isOpen={isMenuOpen} onClose={() => setIsMenuOpen(false)} />
       </nav>
     </header>
   );

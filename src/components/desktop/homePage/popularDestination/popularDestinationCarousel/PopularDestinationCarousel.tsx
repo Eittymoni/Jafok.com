@@ -23,6 +23,7 @@ export default function PopularDestinationCarousel() {
                     delay: 2500,
                     disableOnInteraction: false,
                 }}
+                 loop={true}
                 initialSlide={4}
                 coverflowEffect={{
                     rotate: 50,
