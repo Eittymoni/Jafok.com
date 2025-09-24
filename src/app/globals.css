@@ -87,3 +87,61 @@ button.slick-arrow.slick-prev::before {
     height: 660px !important;
   }
 }
+
+/* about-us page HeroSection bg */
+.aboutHero-bg{
+  background-image: url('/aboutUs.svg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 450px;
+
+}
+
+/* about-us How We Do section bg */
+
+.howWeDo-bg{
+  background-image: url('/howWeDoBg.svg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 682px;
+  background-size: 100%;
+}
+@media (max-width: 730px) {
+  .howWeDo-bg {
+    background: none !important;
+  }
+}
+/* about-us Our Story section bg */
+
+.ourStory-bg{
+  background-image: url('/ourStoryBg.svg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 682px;
+  background-size: 100%;
+}
+@media (max-width: 730px) {
+.ourStory-bg {
+    background: none !important;
+        height: 500px;
+  }
+}
+/* about-us Our vision section bg */
+
+.ourVision-bg{
+  background-image: url('/ourVisionBg.svg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 682px;
+  background-size: 100%;
+}
+@media (max-width: 730px) {
+  .ourVision-bg {
+    background: none !important;
+     height: 500px;
+  }
+}
