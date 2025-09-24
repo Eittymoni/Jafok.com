@@ -58,7 +58,7 @@ const MenuSidebar: React.FC<MenuSidebarProps> = ({ collapsed }) => {
                 <Link
                   href={item.path}
                   className={`flex items-center gap-3 p-2 rounded-md 
-                    ${isActive ? 'text-sky-500 font-semibold' : 'text-gray-500'}
+                    ${isActive ? 'text-sky-500' : 'text-gray-500'}
                     hover:bg-gray-100 transition-colors
                   `}
                 >
