@@ -8,11 +8,10 @@ import logo from '../../../../public/Logo.svg'
 import { HiMiniBars3 } from 'react-icons/hi2';
 
 interface NavbarInterface {
-  collapsed: boolean;
-  toggleCollapsed: () => void;
+  toggleCollapsed?: () => void;
 }
 
-const Navbar: React.FC<NavbarInterface> = ({ collapsed, toggleCollapsed }) => {
+const Navbar: React.FC<NavbarInterface> = ({ toggleCollapsed }) => {
   return (
     <header className="bg-white ml-10 mr-4">
       <nav className="">
