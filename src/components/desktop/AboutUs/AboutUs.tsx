@@ -7,6 +7,7 @@ import HowWeDo from './HowWeDo/HowWeDo'
 import OurStory from './OurStory/OurStory'
 import OurVision from './OurVision/OurVision'
 import Footer from '@/shared/desktop/footer/Footer'
+import Navbar from '@/shared/desktop/navbar/Navbar'
 
 
 
@@ -15,7 +16,7 @@ import Footer from '@/shared/desktop/footer/Footer'
 const AboutUs:React.FC = () => {
   return (
    <div>
-
+<Navbar/>
 <HeroSection/>
 <WhoWeAre/>
 <WhereWeAre/>
