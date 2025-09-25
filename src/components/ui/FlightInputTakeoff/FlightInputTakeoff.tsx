@@ -23,7 +23,7 @@ const SAMPLE_AIRPORTS: Airport[] = [
     { code: "CXB", city: "Cox’s Bazar", airport: "Cox’s Bazar Airport" },
 ];
 
-const FlightInput: React.FC<FlightInputProps> = ({ airports = SAMPLE_AIRPORTS }) => {
+const FlightInputTakeoff: React.FC<FlightInputProps> = ({ airports = SAMPLE_AIRPORTS }) => {
     const [open, setOpen] = useState(false);
     const [query, setQuery] = useState("");
     const [selected, setSelected] = useState<Airport>(airports[0]);
@@ -132,7 +132,7 @@ const FlightInput: React.FC<FlightInputProps> = ({ airports = SAMPLE_AIRPORTS })
                     </div>
 
                     {/* results */}
-                    <div className="mt-3 max-h-60 overflow-auto">
+                    <div className="mt-3 max-h-60 overflow-auto flight-input-scrollbar">
                         {filtered.length === 0 ? (
                             <div className="py-4 text-center text-sm text-gray-500">
                                 No matching cities / airports
@@ -166,4 +166,4 @@ const FlightInput: React.FC<FlightInputProps> = ({ airports = SAMPLE_AIRPORTS })
     );
 };
 
-export default FlightInput;
+export default FlightInputTakeoff;

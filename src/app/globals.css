@@ -89,7 +89,7 @@ button.slick-arrow.slick-prev::before {
 }
 
 /* about-us page HeroSection bg */
-.aboutHero-bg{
+.aboutHero-bg {
   background-image: url('/aboutUs.svg');
   background-size: cover;
   background-position: center;
@@ -100,7 +100,7 @@ button.slick-arrow.slick-prev::before {
 
 /* about-us How We Do section bg */
 
-.howWeDo-bg{
+.howWeDo-bg {
   background-image: url('/howWeDoBg.svg');
   background-size: cover;
   background-position: center;
@@ -108,14 +108,16 @@ button.slick-arrow.slick-prev::before {
   height: 682px;
   background-size: 100%;
 }
+
 @media (max-width: 730px) {
   .howWeDo-bg {
     background: none !important;
   }
 }
+
 /* about-us Our Story section bg */
 
-.ourStory-bg{
+.ourStory-bg {
   background-image: url('/ourStoryBg.svg');
   background-size: cover;
   background-position: center;
@@ -125,20 +127,30 @@ button.slick-arrow.slick-prev::before {
 }
 
 
-.main-home-scrollbar::-webkit-scrollbar{
+.main-home-scrollbar::-webkit-scrollbar {
   display: none !important;
 }
 
+.flight-input-scrollbar::-webkit-scrollbar {
+  width: 5px;
+  /* Scrollbar er mota */
+}
+
+.flight-input-scrollbar::-webkit-scrollbar-thumb {
+  background-color: var(--color-primary);
+  border-radius: 10px;
+}
 
 @media (max-width: 730px) {
-.ourStory-bg {
+  .ourStory-bg {
     background: none !important;
-        height: 500px;
+    height: 500px;
   }
 }
+
 /* about-us Our vision section bg */
 
-.ourVision-bg{
+.ourVision-bg {
   background-image: url('/ourVisionBg.svg');
   background-size: cover;
   background-position: center;
@@ -146,9 +158,10 @@ button.slick-arrow.slick-prev::before {
   height: 682px;
   background-size: 100%;
 }
+
 @media (max-width: 730px) {
   .ourVision-bg {
     background: none !important;
-     height: 500px;
+    height: 500px;
   }
 }
