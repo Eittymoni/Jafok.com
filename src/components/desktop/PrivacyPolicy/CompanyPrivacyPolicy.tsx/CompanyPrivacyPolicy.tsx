@@ -7,7 +7,7 @@ const CompanyPrivacyPolicy:React.FC = () => {
         <h3 className='privacy-heading pt-3'>Company Name: JAFOK</h3>
         <p className='privacy-paragraph pt-3 '>At JAFOK, we value your trust and are committed to protecting your privacy. This Privacy Policy explains how we collect, use, share, and safeguard your personal information when you use our services. By accessing our website, mobile application, or availing our services, you agree to the practices described in this policy.</p>
 
-        {/* 1 */}
+        {/* 1 no policy */}
         <h3 className='privacy-heading pb-5 pt-10'>1. Information We Collect</h3>
         <p className='paragraph-semibold pb-3 pl-2'>When you use JAFOK services, we may collect the following information:</p>
         <ul className='privacy-paragraph list-disc space-y-3 pl-5 list-inside'>
@@ -17,7 +17,7 @@ const CompanyPrivacyPolicy:React.FC = () => {
         <li>Technical Information: IP address, device information, browser type, cookies, and location data when you visit our website or app.</li>
 
         </ul>
-        {/* 2 */}
+        {/* 2 no policy  */}
         <h3 className='privacy-heading pt-10 pb-5'>2. How We Use Your Information</h3>
         <p className='paragraph-semibold pb-3 pl-2'>We use your information for purposes including:</p>
         <ul className='privacy-paragraph list-disc space-y-3 pl-5 list-inside'>
@@ -28,7 +28,7 @@ const CompanyPrivacyPolicy:React.FC = () => {
           <li>To send promotional offers, newsletters, and updates (you may opt out anytime).</li>
 
         </ul> 
-        {/* 3 */}
+        {/* 3 no policy  */}
 
         <h3 className='privacy-heading pt-10 pb-5'>3. Sharing of Information</h3>
         <p className='paragraph-semibold pb-3 pl-2'>  We may share your information with:</p>
@@ -41,7 +41,7 @@ const CompanyPrivacyPolicy:React.FC = () => {
         </ul>
         <p className='paragraph-semibold pt-6'>We do not sell your personal information to third parties.</p>
 
-        {/* 4 */}
+        {/* 4 no policy */}
         <h3 className='privacy-heading pt-10 pb-5'>4. Data Protection & Security</h3>
         <ul className='privacy-paragraph list-disc space-y-3 pl-5 list-inside'>
       <li>We use industry-standard encryption and security measures to protect your personal data.</li>
@@ -49,7 +49,7 @@ const CompanyPrivacyPolicy:React.FC = () => {
       <li>While we strive to protect your data, no method of transmission over the internet is 100% secure.</li>
         </ul>
 
-      {/* 5 */}
+      {/* 5 no policy */}
       <h3 className='privacy-heading pt-10 pb-5'>5. Cookies & Tracking Technologies</h3>
       <p className='paragraph-semibold pb-3 pl-2'>  Our website and app use cookies to:</p>
       <ul className='privacy-paragraph list-disc space-y-3 pl-5 list-inside'>
@@ -60,7 +60,7 @@ const CompanyPrivacyPolicy:React.FC = () => {
       </ul>
       <p className='paragraph-semibold pt-6'>You can manage or disable cookies in your browser settings.</p>
 
-      {/* 6 */}
+      {/* 6 no policy */}
       <h3 className='privacy-heading pt-10 pb-5'>6. Your Rights</h3>
       <p className='paragraph-semibold pb-3 pl-2'>As a customer, you have the right to:</p>
       <ul className='privacy-paragraph list-disc space-y-3 pl-5 list-inside'>
@@ -70,15 +70,15 @@ const CompanyPrivacyPolicy:React.FC = () => {
         <li>Withdraw consent where applicable.</li>
 
       </ul>
-      {/* 7 */}
+      {/* 7 no policy */}
       <h3 className='privacy-heading pt-10 pb-5'>7. Third-Party Links</h3>
       <p className='privacy-paragraph'>Our website or app may contain links to third-party websites. We are not responsible for the privacy practices or content of those websites.</p>
 
-      {/* 8 */}
+      {/* 8 no policy */}
       <h3 className='privacy-heading pt-10 pb-5'>8. Children’s Privacy</h3>
       <p className='privacy-paragraph'>Our services are not directed towards individuals under the age of 18. We do not knowingly collect personal information from children.</p>
 
-      {/* 9 */}
+      {/* 9 no policy */}
       <h3 className='privacy-heading pt-10 pb-5'>9. Updates to Privacy Policy</h3>
       <p className='privacy-paragraph'>We may update this Privacy Policy from time to time. Changes will be posted on our website with the updated effective date.</p>
 
