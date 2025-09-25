@@ -92,15 +92,13 @@ const FlightInputTakeoff: React.FC<FlightInputProps> = ({ airports = SAMPLE_AIRP
             {!open && (
                 <div
                     onClick={() => setOpen(true)}
-                    className="relative flex items-center gap-3 bg-white border border-gray-300 rounded-xl px-2 py-3 cursor-pointer"
+                    className="relative flex items-center gap-1.5 bg-white border border-gray-300 rounded-xl px-2 py-3 cursor-pointer"
                 >
-                    <div className="flex items-center justify-center w-10 h-10 rounded-lg bg-sky-50">
-                        <MdOutlineFlightTakeoff className="text-primary text-xl" />
-                    </div>
+                    <MdOutlineFlightTakeoff className="text-primary text-xl" />
 
-                    <div className="flex-1 min-w-0">
-                        <div className="flex items-center gap-3">
-                            <div className="text-xl font-semibold tracking-tight border-r pr-3 border-dashed border-r-gray-300">
+                    <div className="flex-1 min-w-28">
+                        <div className="flex items-center gap-2">
+                            <div className="font-semibold tracking-tight border-r pr-3 border-dashed border-r-gray-300">
                                 {selected.code}
                             </div>
 
@@ -112,7 +110,7 @@ const FlightInputTakeoff: React.FC<FlightInputProps> = ({ airports = SAMPLE_AIRP
                     </div>
 
                     <div className="flex items-center">
-                        <IoIosArrowDropdown className="text-gray-400 text-2xl" />
+                        <IoIosArrowDropdown className="text-gray-300 text-2xl" />
                     </div>
                 </div>
             )}

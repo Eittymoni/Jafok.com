@@ -2,7 +2,7 @@
 
 import React, { useEffect, useRef, useState } from "react";
 import { IoIosArrowDropdown } from "react-icons/io";
-import { MdOutlineFlightTakeoff } from "react-icons/md";
+import { MdOutlineFlightLand } from "react-icons/md";
 
 type Airport = {
     code: string;
@@ -85,22 +85,20 @@ const FlightInputLand: React.FC<FlightInputProps> = ({ airports = SAMPLE_AIRPORT
         <div ref={containerRef} className="relative w-full max-w-[16rem]">
             {/* Floating Label (always visible) */}
             <span className="absolute -top-2 left-6 px-1 text-[10px] font-semibold uppercase text-primary bg-white z-30">
-                Departure City
+                Arrival City
             </span>
 
             {/* Compact view */}
             {!open && (
                 <div
                     onClick={() => setOpen(true)}
-                    className="relative flex items-center gap-3 bg-white border border-gray-300 rounded-xl px-2 py-3 cursor-pointer"
+                    className="relative flex items-center gap-1.5 bg-white border border-gray-300 rounded-xl px-2 py-3 cursor-pointer"
                 >
-                    <div className="flex items-center justify-center w-10 h-10 rounded-lg bg-sky-50">
-                        <MdOutlineFlightTakeoff className="text-primary text-xl" />
-                    </div>
+                    <MdOutlineFlightLand className="text-primary text-xl" />
 
-                    <div className="flex-1 min-w-0">
-                        <div className="flex items-center gap-3">
-                            <div className="text-xl font-semibold tracking-tight border-r pr-3 border-dashed border-r-gray-300">
+                    <div className="flex-1 min-w-28">
+                        <div className="flex items-center gap-2">
+                            <div className="font-semibold tracking-tight border-r pr-3 border-dashed border-r-gray-300">
                                 {selected.code}
                             </div>
 
@@ -112,7 +110,7 @@ const FlightInputLand: React.FC<FlightInputProps> = ({ airports = SAMPLE_AIRPORT
                     </div>
 
                     <div className="flex items-center">
-                        <IoIosArrowDropdown className="text-gray-400 text-2xl" />
+                        <IoIosArrowDropdown className="text-gray-300 text-2xl" />
                     </div>
                 </div>
             )}
