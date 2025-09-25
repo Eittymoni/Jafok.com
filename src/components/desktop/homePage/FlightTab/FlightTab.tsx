@@ -1,7 +1,7 @@
 'use client'
-import FlightInputLand from '@/components/ui/FlightInputLand/FlightInputLand';
-import FlightInputTakeoff from '@/components/ui/FlightInputTakeoff/FlightInputTakeoff';
 import React, { useState } from 'react';
+import OneWay from './OneWay';
+import Multicity from './Multicity';
 
 const FlightTab: React.FC = () => {
     const [activeTab, setActiveTab] = useState('oneway');
@@ -36,13 +36,8 @@ const FlightTab: React.FC = () => {
             <div className={`${activeTab === 'oneway' ? 'bg-secondary' : 'bg-white'} rounded-b-4xl rounded-tr-3xl`}>
                 {
                     activeTab === 'oneway' ?
-                        <div className='bg-white pb-10 border border-primary rounded-3xl p-4 grid grid-cols-5 gap-x-2'>
-                            <FlightInputTakeoff />
-                            <FlightInputLand />
-                        </div> :
-                        <div className='bg-white pb-10 border border-primary rounded-3xl p-4 grid grid-cols-5 gap-x-2'>
-                            <FlightInputTakeoff />
-                        </div>
+                        <OneWay /> :
+                        <Multicity />
                 }
             </div>
         </div>
