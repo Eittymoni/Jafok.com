@@ -1,0 +1,19 @@
+.css-vycme6-MuiPickersInputBase-root-MuiPickersOutlinedInput-root {
+  border-radius: 10px !important;
+  padding: 4px 10px !important;
+  font-size: 14px !important;
+  color: #6a7282 !important;
+}
+
+.css-113d811-MuiFormLabel-root-MuiInputLabel-root {
+  font-size: 13px !important;
+  font-weight: 400 !important;
+}
+
+.custom-datepicker .MuiOutlinedInput-root:hover fieldset {
+  border-color: var(--color-primary) !important;
+}
+
+.custom-datepicker .MuiOutlinedInput-root.Mui-focused fieldset {
+  border-color: red !important;
+}
