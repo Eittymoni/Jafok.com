@@ -155,3 +155,26 @@ button.slick-arrow.slick-prev::before {
   height: 450px;
 
 }
+/* Privacy policy page privacy heading */
+.privacy-heading {
+  color: #000;
+  font-size: 20px;   
+  font-weight: 600;  
+  line-height: normal;
+}
+/* Privacy policy page privacy paraghraph */
+.privacy-paragraph {
+  color: #000;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+/* Privacy policy page privacy paraghraph-semibol */
+.paragraph-semibold {
+  color: #000;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}

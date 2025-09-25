@@ -33,7 +33,7 @@ const WhoWeAre: React.FC = () => {
                         <p className='text-[#6C6C6C]  text-base font-normal leading-[170.023%]'>At <span className='font-semibold'>Jafok</span>, we simplify the travel process by offering a <span className='font-semibold'>
                             one-stop solution </span> for all your needs:</p>
 
-                        <ul className="list-disc pl-5 text-[#6C6C6C] text-base font-normal leading-[170.023%] pt-5 space-y-3">
+                        <ul className="list-disc pl-5 list-inside text-[#6C6C6C] text-base font-normal leading-[170.023%] pt-5 space-y-3">
                             <li> <span className='font-semibold'>Visa Processing</span> – Fast, reliable, and hassle-free visa services.</li>
                             <li > <span className='font-semibold'>Air Tickets</span> – Affordable and flexible flight booking options worldwide.</li>
                             <li className=''><span className='font-semibold'>Tours & Activities</span>  – Handpicked experiences, adventure tours, and cultural activities.</li>
