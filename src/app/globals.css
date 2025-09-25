@@ -126,7 +126,7 @@ button.slick-arrow.slick-prev::before {
 
 
 .main-home-scrollbar::-webkit-scrollbar{
-  display: none;
+  display: none !important;
 }
 
 
