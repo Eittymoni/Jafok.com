@@ -145,3 +145,13 @@ button.slick-arrow.slick-prev::before {
      height: 500px;
   }
 }
+
+/* Privacy-policy page HeroSection bg */
+.privacyHero-bg{
+  background-image: url('/privacyPolicyBg.svg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 450px;
+
+}
