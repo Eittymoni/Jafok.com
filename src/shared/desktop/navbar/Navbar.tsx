@@ -13,8 +13,8 @@ interface NavbarInterface {
 
 const Navbar: React.FC<NavbarInterface> = ({ toggleCollapsed }) => {
   return (
-    <header className="bg-white ml-10 mr-4">
-      <nav className="">
+    <header className="bg-white border-b border-b-gray-200">
+      <nav className="ml-10 mr-4">
         <div className="flex justify-between items-center h-16">
 
           {/* Logo */}

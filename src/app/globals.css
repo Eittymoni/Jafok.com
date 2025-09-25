@@ -123,6 +123,13 @@ button.slick-arrow.slick-prev::before {
   height: 682px;
   background-size: 100%;
 }
+
+
+.main-home-scrollbar::-webkit-scrollbar{
+  display: none;
+}
+
+
 @media (max-width: 730px) {
 .ourStory-bg {
     background: none !important;

@@ -32,7 +32,7 @@ const MainHomeLayoutDS = () => {
                 toggleCollapsed={toggleCollapsed}
             />
             <div className="flex flex-1 overflow-hidden">
-                <div className="flex-1 bg-slate-100 overflow-y-auto">
+                <div className="flex-1 bg-white overflow-y-auto main-home-scrollbar">
                     <div className="h-full">
                         <DesktopHome />
                     </div>
