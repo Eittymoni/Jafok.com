@@ -1,0 +1,45 @@
+.howWeDoCurve {
+	width: 350px; 
+	height: 300px;
+	border-radius: 25px;
+	
+}
+
+@media (min-width: 728px) { /* md devices */
+	.howWeDoCurve {
+		width: 480px;
+		height: 350px;
+		
+	}
+}
+
+@media (min-width: 984px) { /* lg devices */
+	.howWeDoCurve {
+		width: 480px;
+		height: 450px;
+		transform: perspective(500px) rotateY(20deg) skew(3deg);
+	}
+}
+
+.howWeDoCurve img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	border-radius: 25px;
+}
+
+/* about-us How We Do section bg */
+
+.howWeDo-bg{
+  background-image: url('/howWeDoBg.svg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 682px;
+  background-size: 100%;
+}
+@media (max-width: 984px) {
+  .howWeDo-bg {
+    background: none !important;
+  }
+}

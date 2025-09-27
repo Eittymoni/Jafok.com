@@ -98,21 +98,7 @@ button.slick-arrow.slick-prev::before {
 
 }
 
-/* about-us How We Do section bg */
 
-.howWeDo-bg{
-  background-image: url('/howWeDoBg.svg');
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  height: 682px;
-  background-size: 100%;
-}
-@media (max-width: 730px) {
-  .howWeDo-bg {
-    background: none !important;
-  }
-}
 /* about-us Our Story section bg */
 
 .ourStory-bg{

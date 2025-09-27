@@ -1,13 +1,13 @@
 
 import React from 'react'
 import HeroSection from './HeroSection/AboutHeroSection'
-import WhoWeAre from './WhoWeAre/WhoWeAre'
 import WhereWeAre from './WhereWeAre/WhereWeAre'
 import HowWeDo from './HowWeDo/HowWeDo'
 import OurStory from './OurStory/OurStory'
 import OurVision from './OurVision/OurVision'
 import Footer from '@/shared/desktop/footer/Footer'
 import Navbar from '@/shared/desktop/navbar/Navbar'
+import AboutCompany from './AboutCompany/AboutCompany'
 
 
 
@@ -18,13 +18,13 @@ const AboutUs:React.FC = () => {
    <div>
 <Navbar/>
 <HeroSection/>
-<WhoWeAre/>
+<AboutCompany/>
 <WhereWeAre/>
 <HowWeDo/>
-<OurVision/>
+{/* <OurVision/>
 <OurStory/>
 
-<Footer/>
+<Footer/> */}
  </div>
   )
 }

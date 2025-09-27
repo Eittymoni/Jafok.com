@@ -1,24 +1,26 @@
 import Button from '@/components/ui/button/Button'
 import Image from 'next/image'
 import React from 'react'
+import "./howWeDo.css"
 
 const HowWeDo: React.FC = () => {
     return (
         <div className='pt-10 container mx-auto'>
-            <div className="lg:max-w-5xl w-full mx-auto gap-4 md:py-10 py-0 ">
+            <div className="lg:max-w-5xl w-full mx-auto gap-4  ">
 
-                
-                <div className="lg:ml-50 md:ml-0 howWeDo-bg relative px-4 md:flex md:flex-col md:justify-between md:items-center max-[730px]:bg-none">
-                    
-                    <Image 
-                        src="/howWeDo.svg"
-                        alt="How We Do"
-                        width={550}
-                        height={530}
-                      className='relative w-[350px] h-[300px] md:[450px] md:[480px] lg:w-[550px] lg:h-[530px] lg:absolute lg:-left-52 lg:top-1/2 lg:-translate-y-1/2'/>
+                <div className="lg:ml-50 md:ml-0 howWeDo-bg relative flex flex-col justify-center items-center  px-4 md:flex md:flex-col md:justify-between md:items-center max-[730px]:bg-none">
 
-                    <div className="lg:absolute top-1/2 -translate-y-1/2 right-1 mt-40 md:mt-0">
-                        <div className="max-w-md mx-auto px-2">
+                    <div className="howWeDoCurve relative lg:absolute lg:-left-40 lg:top-1/2 lg:-translate-y-1/2 flex justify-center items-center">
+                        <Image
+                            src="/flight2.svg"
+                            alt="How We Do"
+                            width={0}
+                            height={0}
+                            className="howWeDoCurve-img"
+                        />
+                    </div>
+                    <div className="lg:absolute top-1/2  -translate-y-1/2 right-1 mt-40 md:mt-0 ">
+                        <div className="max-w-md mx-auto px-2 md:-mt-32">
                             <h2 className="font-normal leading-normal text-3xl text-secondary pb-5">
                                 How We Do It
                             </h2>
@@ -34,6 +36,7 @@ const HowWeDo: React.FC = () => {
                 </div>
 
             </div>
+
         </div>
     )
 }
