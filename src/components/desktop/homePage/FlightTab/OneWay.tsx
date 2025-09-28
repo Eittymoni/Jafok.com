@@ -1,6 +1,7 @@
 import CustomDatePicker from '@/components/ui/CustomDatepicker/CustomDatepicker';
 import FlightInputLand from '@/components/ui/FlightInputLand/FlightInputLand';
 import FlightInputTakeoff from '@/components/ui/FlightInputTakeoff/FlightInputTakeoff';
+import TravellerClass from '@/components/ui/TravellerClass/TravellerClass';
 import React from 'react';
 import { IoIosSearch } from 'react-icons/io';
 
@@ -17,6 +18,7 @@ const OneWay: React.FC = () => {
                 label='RETURN DATE'
                 format="DD | MMM ddd YYYY"
             />
+            <TravellerClass />
             <div className='absolute flex items-center justify-center -bottom-6 w-full'>
                 <button
                     type='submit'

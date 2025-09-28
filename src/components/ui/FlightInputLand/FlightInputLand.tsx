@@ -84,7 +84,7 @@ const FlightInputLand: React.FC<FlightInputProps> = ({ airports = SAMPLE_AIRPORT
     return (
         <div ref={containerRef} className="relative w-full max-w-[16rem]">
             {/* Floating Label (always visible) */}
-            <span className="absolute -top-2 left-6 px-1 text-[10px] font-semibold uppercase text-primary bg-white z-30">
+            <span className="absolute -top-2 left-2 px-1 text-[10px] font-semibold uppercase text-primary bg-white z-30">
                 Arrival City
             </span>
 
