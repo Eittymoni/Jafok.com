@@ -33,9 +33,27 @@ const TravellerClass = () => {
                     <div className="absolute top-full right-0 min-w-80 p-2 bg-white border border-gray-300 rounded-md shadow-lg z-10">
                         <div className="grid grid-cols-2">
                             <div className="col-span-1 space-y-2">
-                                <div className="flex items-center gap-x-1.5">
-                                    <IoIosMan className="text-primary" />
-                                    <span className="text-xs">Adults</span>
+                                <div className="flex items-center justify-between pr-4">
+                                    <div className="flex items-center gap-x-1.5">
+                                        <IoIosMan className="text-primary" />
+                                        <span className="text-xs">Adults</span>
+                                    </div>
+                                    <div className="flex items-center gap-2">
+                                        <span className="text-xs">{travelers}</span>
+                                        <button
+                                            onClick={() => setTravelers(prev => Math.max(prev - 1, 0))}
+                                            className="cursor-pointer"
+                                        >
+                                            -
+                                        </button>
+                                        <button
+                                            onClick={() => setTravelers(prev => prev + 1)}
+                                            className="cursor-pointer border-l pl-1.5 border-l-primary"
+                                        >
+                                            +
+                                        </button>
+                                    </div>
+
                                 </div>
                                 <div className="flex items-center gap-x-1.5">
                                     <FaChildDress className="text-primary" />
