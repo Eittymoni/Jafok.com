@@ -142,8 +142,8 @@ const FlightInputLand: React.FC<FlightInputProps> = ({ airports = SAMPLE_AIRPORT
                                     onClick={() => handleSelect(it)}
                                     className="w-full cursor-pointer text-left flex items-center gap-3 py-3 px-2 hover:bg-sky-50"
                                 >
-                                    <div className="w-14 flex-shrink-0">
-                                        <div className="text-lg font-semibold border-r border-gray-300 border-dashed">
+                                    <div className="w-10 flex-shrink-0">
+                                        <div className="font-semibold border-r border-gray-300 border-dashed">
                                             {it.code}
                                         </div>
                                     </div>

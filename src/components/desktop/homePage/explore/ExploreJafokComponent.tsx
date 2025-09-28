@@ -4,7 +4,6 @@ import ExploreCarousel from './exploreCarosal/ExploreCarosal'
 
 import { SlPlane } from 'react-icons/sl'
 import Button from '@/components/ui/button/Button'
-import FlightInputTakeoff from '@/components/ui/FlightInputTakeoff/FlightInputTakeoff'
 
 
 
@@ -13,7 +12,6 @@ const ExploreJafokComponent: React.FC = () => {
         <div className='py-10 bg-gradient-to-b from-[rgba(255,255,255,0.14)] to-primary'>
             <div className="container mx-auto">
                 <div className=" flex flex-col justify-center items-center">
-                    <FlightInputTakeoff/>
                     <Image
                         src="/ExploreWithJafok.svg"
                         alt="explore_jafok"
