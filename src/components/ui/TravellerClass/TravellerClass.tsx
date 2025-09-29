@@ -28,7 +28,9 @@ const TravellerClass = () => {
                     </div>
                     <span className="text-gray-500 line-clamp-1">• {selectedClass}</span>
                 </div>
-                <IoIosArrowDropdown className={`text-gray-300 text-2xl transition-transform ${open ? "rotate-180" : ""}`} />
+                <div>
+                    <IoIosArrowDropdown className={`text-gray-300 text-2xl transition-transform ${open ? "rotate-180" : ""}`} />
+                </div>
                 {open && (
                     <div className="absolute top-full right-0 min-w-80 p-2 bg-white border border-gray-300 rounded-md shadow-lg z-10">
                         <div className="grid grid-cols-2">
