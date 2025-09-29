@@ -4,6 +4,7 @@ import { FaPassport, FaPlane } from 'react-icons/fa';
 import { MdHealthAndSafety, MdOutlineNordicWalking } from 'react-icons/md';
 import { RiHotelBedFill } from 'react-icons/ri';
 import FlightTab from '../FlightTab/FlightTab';
+import HotelTab from '../hotelTab/HotelTab';
 
 const tabs = [
     {
@@ -14,7 +15,7 @@ const tabs = [
     {
         label: "Hotel",
         icon: <RiHotelBedFill className="h-5 w-5 text-primary" />,
-        children: <p className="p-4">Hello from Hotel tab</p>
+        children: <HotelTab />
     },
     {
         label: "Visa",
