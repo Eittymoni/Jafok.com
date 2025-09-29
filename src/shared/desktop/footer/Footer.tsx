@@ -6,10 +6,13 @@ import { FaInstagram } from 'react-icons/fa6';
 import SubscribeNewsletters from './subscribeNewsletters/SubscribeNewsletters';
 import logoWhite from '../../../../public/Logowhite.svg'
 
+interface FooterInterface {
+  isHome?: boolean
+}
 
-const Footer: React.FC = () => {
+const Footer: React.FC<FooterInterface> = ({ isHome }) => {
   return (
-    <footer className="relative">
+    <footer className={`relative ${!isHome ? 'hidden' : 'block'}`}>
       <div className="mobileFooter-bg bg-primary"></div>
 
       <div className="absolute top-72 left-1/2 -translate-x-1/2 z-10 w-full max-w-7xl px-4  ">

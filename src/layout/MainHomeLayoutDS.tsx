@@ -29,6 +29,7 @@ const MainHomeLayoutDS = () => {
         // </div>
         <div className="h-screen flex flex-col">
             <Navbar
+                isHome={true}
                 toggleCollapsed={toggleCollapsed}
             />
             <div className="flex flex-1 overflow-hidden">

@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Poppins } from "next/font/google";
 import "./globals.css";
+import Navbar from "@/shared/desktop/navbar/Navbar";
+import Footer from "@/shared/desktop/footer/Footer";
 
 
 const poppins = Poppins({
@@ -25,7 +27,11 @@ export default function RootLayout({
       <body
         className={`${poppins.variable} antialiased`}
       >
+        <div className="hidden md:block">
+          <Navbar isHome={false} />
+        </div>
         {children}
+        <Footer isHome={false}/>
       </body>
     </html>
   );
