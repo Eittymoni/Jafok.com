@@ -17,7 +17,7 @@
 	.howWeDoCurve {
 		width: 480px;
 		height: 450px;
-		transform: perspective(500px) rotateY(20deg) skew(3deg);
+		transform: perspective(500px) rotateY(20deg) skew(1deg);
 	}
 }
 

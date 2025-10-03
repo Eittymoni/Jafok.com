@@ -99,22 +99,7 @@ button.slick-arrow.slick-prev::before {
 }
 
 
-/* about-us Our Story section bg */
 
-.ourStory-bg{
-  background-image: url('/ourStoryBg.svg');
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  height: 682px;
-  background-size: 100%;
-}
-@media (max-width: 730px) {
-.ourStory-bg {
-    background: none !important;
-        height: 500px;
-  }
-}
 /* about-us Our vision section bg */
 
 .ourVision-bg{

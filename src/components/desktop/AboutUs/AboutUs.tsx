@@ -21,10 +21,10 @@ const AboutUs:React.FC = () => {
 <AboutCompany/>
 <WhereWeAre/>
 <HowWeDo/>
-{/* <OurVision/>
-<OurStory/>
+{/* <OurVision/> */}
+ <OurStory/>
 
-<Footer/> */}
+{/* <Footer/> */}
  </div>
   )
 }
