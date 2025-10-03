@@ -9,12 +9,14 @@ import { HiMiniBars3 } from 'react-icons/hi2';
 
 interface NavbarInterface {
   toggleCollapsed?: () => void;
+  isHome?: boolean
 }
 
-const Navbar: React.FC<NavbarInterface> = ({ toggleCollapsed }) => {
+const Navbar: React.FC<NavbarInterface> = ({ isHome, toggleCollapsed }) => {
+
   return (
-    <header className="bg-white ml-10 mr-4">
-      <nav className="">
+    <header className={`bg-white border-b border-b-gray-200 ${!isHome ? 'hidden' : 'block'}`}>
+      <nav className="ml-10 mr-4">
         <div className="flex justify-between items-center h-16">
 
           {/* Logo */}

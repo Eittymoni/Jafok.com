@@ -89,7 +89,7 @@ button.slick-arrow.slick-prev::before {
 }
 
 /* about-us page HeroSection bg */
-.aboutHero-bg{
+.aboutHero-bg {
   background-image: url('/aboutUs.svg');
   background-size: cover;
   background-position: center;

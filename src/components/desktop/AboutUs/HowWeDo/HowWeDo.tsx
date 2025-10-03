@@ -5,8 +5,8 @@ import "./howWeDo.css"
 
 const HowWeDo: React.FC = () => {
     return (
-        <div className='pt-10 container mx-auto'>
-            <div className="lg:max-w-5xl w-full mx-auto gap-4  ">
+        <div className='pt-15 md:pt-10  container mx-auto'>
+            <div className="lg:max-w-5xl w-full mx-auto px-4  ">
 
                 <div className="lg:ml-50 md:ml-0 howWeDo-bg relative flex flex-col justify-center items-center  px-4 md:flex md:flex-col md:justify-between md:items-center max-[730px]:bg-none">
 

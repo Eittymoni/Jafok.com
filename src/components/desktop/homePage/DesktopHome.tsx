@@ -21,7 +21,7 @@ const DesktopHome: React.FC = () => {
       <ExclusiveOffers />
       <TourPackages />
       <PopularDestination />
-      <Footer />
+      <Footer isHome={true} />
     </div>
   );
 }

@@ -10,11 +10,11 @@ const OurStory: React.FC = () => {
 
                 <div className="lg:ml-50 md:ml-0 howWeDo-bg relative flex flex-col justify-center items-center  px-4 md:flex md:flex-col md:justify-between md:items-center max-[730px]:bg-none">
                     <div className="ourStoryCurve  relative lg:absolute lg:-left-40 lg:top-1/2 lg:-translate-y-1/2 flex justify-center items-center">
-                        <Image src="/ourStory.svg"
+                        <Image  src="/flight4.svg"
                             alt='Our Story'
                             width={0}
                             height={0}
-                            className='howWeDoCurve-img'
+                            className='ourStoryCurve-img'
                         />
 
                     </div>

@@ -45,7 +45,7 @@ const MenuSidebar: React.FC<MenuSidebarProps> = ({ collapsed }) => {
 
   return (
     <div
-      className={`h-screen bg-white shadow-md transition-all duration-300
+      className={`h-screen md:block hidden bg-white border-l border-l-gray-200 transition-all duration-300
         ${collapsed ? 'w-16' : 'w-48'}
       `}
     >
