@@ -1,9 +1,10 @@
+import FlightSearch from '@/components/desktop/FlightSearch/FlightSearch';
 import React from 'react';
 
 const FlightSearchPage = () => {
     return (
         <div>
-            hello
+        <FlightSearch/>
         </div>
     );
 };
