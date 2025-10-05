@@ -4,7 +4,7 @@ import FlightSearchCard from '@/components/Card/FlightSearchCard/FlightSearchCar
 
 const FlightSearchBody :React.FC = () => {
   return (
-    <div>
+    <div className='container mx-auto'>
       <AllFlights/>
       <FlightSearchCard/>
     </div>
