@@ -12,13 +12,14 @@ const defaultDates: DateOption[] = [
   { date: "Thu, 20 Mar", price: "USD 192.50" },
   { date: "Fri, 21 Mar", price: "USD 164.70" },
   { date: "Sat, 22 Mar", price: "USD 192.50" },
+  
 ];
 
 const DateSelector: React.FC<DateSelectorProps> = ({ dates = defaultDates }) => {
   return (
     <div className="relative">
       {/* Dates List */}
-      <div className="flex justify-start space-x-2 overflow-x-auto pr-10 sm:pr-12 rounded-md bg-white p-3 sm:p-4 scrollbar-hide">
+      <div className="flex justify-start space-x-2  rounded-md bg-white p-3 ">
         {dates.map((day, index) => (
           <div
             key={index}
@@ -35,12 +36,12 @@ const DateSelector: React.FC<DateSelectorProps> = ({ dates = defaultDates }) => 
       </div>
 
       {/* Right Arrow */}
-      <div
+      <button
         className="absolute top-0 right-0 h-full w-8  bg-primary rounded-tr-md rounded-br-md flex items-center justify-center cursor-pointer
         shadow-[-8px_0_15px_-3px_rgba(0,0,0,0.6)]"
       >
         <FaChevronRight className="text-white h-6 w-6" />
-      </div>
+      </button>
     </div>
   );
 };

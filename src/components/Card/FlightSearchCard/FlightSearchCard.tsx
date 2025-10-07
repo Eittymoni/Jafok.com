@@ -8,7 +8,7 @@ import React from 'react';
 const FlightSearchCard: React.FC = () => {
   return (
 
-    <div className="w-full max-w-4xl mx-auto pt-10 ">
+    <div className="w-full  mx-auto mt-2 ">
       <div className="bg-white rounded-2xl shadow-md border border-gray-100 p-6 relative">
         {/* flight logo */}
 

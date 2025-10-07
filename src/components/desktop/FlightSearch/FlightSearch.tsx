@@ -5,7 +5,7 @@ import FlightSearchBody from './FlightSearchBody/FlightSearchBody'
 
 const FlightSearch:React.FC = () => {
   return (
-    <div>
+    <div className='container mx-auto'>
       <FlightSearchHeader/>
       <FlightSearchBody/>
     </div>
