@@ -8,7 +8,7 @@ const OurVision: React.FC = () => {
         <div className=' container mx-auto'>
             <div className="lg:max-w-5xl w-full mx-auto  gap-4  ">
 
-                <div className="lg:mr-50 md:mr-0 howWeDo-bg relative flex flex-col justify-center items-center  px-4 md:flex md:flex-col md:justify-between md:items-center max-[730px]:bg-none">
+                <div className="lg:mr-50 md:mr-0 ourVision-bg  relative flex flex-col justify-center items-center  px-4 md:flex md:flex-col md:justify-between md:items-center max-[730px]:bg-none">
                     <div className="ourVisionCurve  relative lg:absolute lg:-right-40 lg:top-1/2 lg:-translate-y-1/2 flex justify-center items-center">
                         <Image
                             src="/flight3.svg"

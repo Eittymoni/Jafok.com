@@ -19,7 +19,7 @@ const DateSelector: React.FC<DateSelectorProps> = ({ dates = defaultDates }) => 
   return (
     <div className="relative">
       {/* Dates List */}
-      <div className="flex justify-start space-x-2  rounded-md bg-white p-3 ">
+      <div className="flex justify-start space-x-2 overflow-x-auto rounded-md bg-white p-3 ">
         {dates.map((day, index) => (
           <div
             key={index}
