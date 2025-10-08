@@ -1,14 +1,14 @@
 import Button from '@/components/ui/button/Button'
 import React from 'react'
-import { FaSearch } from 'react-icons/fa'
+import { CiSearch } from 'react-icons/ci'
 
 const SearchModify:React.FC= () => {
   return (
     <div>
         
-        <Button className="flex md:gap-3  items-center justify-center cursor-pointer  text-white md:text-base text-[10px] ">
+        <Button className="flex gap-1  items-center justify-center cursor-pointer  text-white md:text-sm text-[10px] ">
            Modify Search
-              <FaSearch className=" md:w-6 md:h-6 w-4 h-4 text-primary" />
+              <CiSearch className=" md:w-6 md:h-6 w-4 h-4 text-primary" />
             </Button>
     </div>
   )

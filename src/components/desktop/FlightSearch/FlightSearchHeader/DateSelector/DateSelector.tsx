@@ -1,6 +1,6 @@
 import React from "react";
-import { FaChevronRight } from "react-icons/fa";
 import { DateOption, DateSelectorProps } from "./dateSelector.interface";
+import { MdKeyboardArrowRight } from "react-icons/md";
 
 
 // Default data
@@ -19,18 +19,18 @@ const DateSelector: React.FC<DateSelectorProps> = ({ dates = defaultDates }) => 
   return (
     <div className="relative">
       {/* Dates List */}
-      <div className="flex justify-start space-x-2 overflow-x-auto rounded-md bg-white p-3 ">
+      <div className="flex justify-start space-x-2 overflow-x-auto rounded-md bg-white p-2 ">
         {dates.map((day, index) => (
           <div
             key={index}
-            className={`flex-shrink-0 px-3 py-2 sm:p-3 rounded-lg text-center text-secondary cursor-pointer transition-colors ${
+            className={`flex-shrink-0 px-3  rounded-lg text-center text-secondary cursor-pointer transition-colors ${
               index === 0
                 ? "bg-[#3ABFF03B] rounded-md "
                 : "hover:bg-primary text-secondary hover:text-white"
             }`}
           >
-            <div className="text-xs sm:text-base font-medium">{day.date}</div>
-            <div className="text-[11px] sm:text-sm">{day.price}</div>
+            <div className="text-sm font-medium">{day.date}</div>
+            <div className="text-xs ">{day.price}</div>
           </div>
         ))}
       </div>
@@ -40,7 +40,7 @@ const DateSelector: React.FC<DateSelectorProps> = ({ dates = defaultDates }) => 
         className="absolute top-0 right-0 h-full w-8  bg-primary rounded-tr-md rounded-br-md flex items-center justify-center cursor-pointer
         shadow-[-8px_0_15px_-3px_rgba(0,0,0,0.6)]"
       >
-        <FaChevronRight className="text-white h-6 w-6" />
+        <MdKeyboardArrowRight className="text-white h-6 w-6" />
       </button>
     </div>
   );
