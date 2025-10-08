@@ -9,10 +9,10 @@ const FlightSearchCard: React.FC = () => {
   return (
 
     <div className="w-full  mx-auto mt-2 ">
-      <div className="bg-white rounded-2xl shadow-md border border-gray-100 p-6 relative">
+      <div className="bg-white rounded-2xl shadow-md border border-gray-100 p-3 relative">
         {/* flight logo */}
 
-        <div className="flex justify-between gap-4 pb-10 ">
+        <div className="flex justify-between gap-4 pb-5 ">
           <div className="w-4/5">
             <FlightLogo />
 

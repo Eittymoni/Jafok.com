@@ -6,7 +6,7 @@ const FlightFare: React.FC = () => {
         <div className="flex flex-col items-end gap-4  ">
             <div className=" text-right ">
 
-                <h3 className="text-sm text-[#0F862D] font-semibold pb-3 ">Lowest Fare</h3>
+                <h3 className="text-sm text-[#0F862D] font-semibold  ">Lowest Fare</h3>
 
                 <div className="relative inline-block text-primary font-semibold text-base md:text-2xl  ">
                     $600
@@ -16,7 +16,7 @@ const FlightFare: React.FC = () => {
                 <p className="text-secondary text-sm">One Way</p>
             </div>
             <div className="">
-            <Button className="bg-secondary text-white md:px-6  px-2  py-1  rounded-lg md:text-sm text-xs font-semibold">
+            <Button className="bg-secondary text-white md:px-6  px-2  py-1  rounded-lg md:text-sm text-xs ">
               Choose
             </Button>
             </div>

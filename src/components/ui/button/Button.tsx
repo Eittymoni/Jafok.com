@@ -21,7 +21,7 @@ const Button: React.FC<ButtonProps> = ({
   return (
     <button
       className={clsx(
-        "font-medium flex items-center gap-2 transition-all cursor-pointer",
+        " flex items-center gap-2 transition-all cursor-pointer",
         className
       )}
       {...props}
