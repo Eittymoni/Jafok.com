@@ -7,7 +7,7 @@ const FlightSearchBody :React.FC = () => {
   return (
     
       
-      <div className="flex gap-10 pt-5 px-2">
+      <div className="flex gap-10  px-2">
         <div className="mt-17 md:block hidden">
              <SearchFilter/>
         </div>

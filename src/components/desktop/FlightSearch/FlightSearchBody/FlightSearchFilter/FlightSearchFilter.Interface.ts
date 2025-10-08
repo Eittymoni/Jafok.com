@@ -4,4 +4,9 @@ export interface FilterOption {
   label: string;
   count?: number;
   price?: number;
+
+}
+ 
+export interface SearchFilterProps {
+  onClose?: () => void; 
 }

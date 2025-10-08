@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 
-import { FilterOption } from './FlightSearchFilter.Interface';
+import { FilterOption, SearchFilterProps } from './FlightSearchFilter.Interface';
 import StopFilter from './StopFilter/StopFilter';
 import AirlinesFilter from './AirlinesFilter/AirlinesFilter';
 import BaggageFilter from './BaggageFilter/BaggageFilter';
@@ -11,7 +11,7 @@ import ArrivalTimeFilter from './ArrivalTimeFilter/ArrivalTimeFilter';
 import AirportFilter from './AirportFilter/AirportFilter';
 import FilterButtons from './FilterButtons/FilterButtons';
 
-const SearchFilter = () => {
+const SearchFilter:React.FC<SearchFilterProps> = ({onClose}) => {
   const [stops, setStops] = useState<string[]>([]);
   const [airlines, setAirlines] = useState<string[]>([]);
   const [baggage, setBaggage] = useState<string[]>([]);
@@ -77,8 +77,16 @@ const SearchFilter = () => {
 
   return (
     <div className="md:w-64 w-48 bg-white border border-gray-200 rounded-xl shadow-sm">
-      <div className="bg-primary text-white font-semibold text-sm px-4 py-2 rounded-t-xl">
+      <div className="bg-primary text-white font-semibold text-sm px-4 py-2 rounded-t-xl flex justify-between ">
         Filter By
+        {onClose && (
+    <button
+      onClick={onClose}
+      className="text-white text-lg hover:text-gray-200"
+    >
+      ✕
+    </button>
+  )}
       </div>
 
       <div className="p-4 space-y-6">
